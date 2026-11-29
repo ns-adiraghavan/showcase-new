@@ -4,6 +4,8 @@
     { "source": "/demos/tcpl-ccm/", "destination": "/demo-files/tcpl-ccm.html" },
     { "source": "/demos/tcpl-audit-mentor", "destination": "/demo-files/tcpl-audit-mentor.html" },
     { "source": "/demos/tcpl-audit-mentor/", "destination": "/demo-files/tcpl-audit-mentor.html" },
+    { "source": "/demos/divisa", "destination": "/demo-files/divisa.html" },
+    { "source": "/demos/divisa/", "destination": "/demo-files/divisa.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ],
   "headers": [
