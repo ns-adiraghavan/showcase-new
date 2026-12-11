@@ -6,10 +6,6 @@
     { "source": "/demos/tcpl-audit-mentor/", "destination": "/demo-files/tcpl-audit-mentor.html" },
     { "source": "/demos/divisa", "destination": "/demo-files/divisa.html" },
     { "source": "/demos/divisa/", "destination": "/demo-files/divisa.html" },
-    { "source": "/demos/abb-ccm", "destination": "/demo-files/abb-ccm.html" },
-    { "source": "/demos/abb-ccm/", "destination": "/demo-files/abb-ccm.html" },
-    { "source": "/demos/abb-audit-mentor", "destination": "/demo-files/abb-audit-mentor.html" },
-    { "source": "/demos/abb-audit-mentor/", "destination": "/demo-files/abb-audit-mentor.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ],
   "headers": [
