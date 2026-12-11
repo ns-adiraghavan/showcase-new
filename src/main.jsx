@@ -5,6 +5,7 @@ import Research from "./Research.jsx";
 import IndustryResearch from "./IndustryResearch.jsx";
 
 // ─── Minimal path router ──────────────────────────────────────────
+//   /demos/<unknown>         → redirected to / (real demos are static files, see nginx.conf)
 //   /research                → Research index
 //   /research/:industry      → IndustryResearch for that industry slug
 //   /research/tech1          → IndustryResearch with industryId="tech" (alt layout, now the standard)
@@ -41,6 +42,14 @@ function usePathname() {
 
 function Root() {
   const path = usePathname();
+
+  // Valid demo URLs (/demos/<name>) are served as static HTML by the web server and never reach
+  // this app. Any other /demos/... path is a mistyped link, so send it to the main showcase.
+  const badDemoPath = path === "/demos" || path.startsWith("/demos/");
+  useEffect(() => {
+    if (badDemoPath) window.location.replace("/");
+  }, [badDemoPath]);
+  if (badDemoPath) return null;
 
   if (path === "/research") {
     return <Research />;
