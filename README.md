@@ -6,6 +6,11 @@
 |------|-----------|-------------|
 | `/` | `src/App.jsx` | Main showcase — Content, Insights, Design, Videos, Social |
 | `/research` | `src/Research.jsx` | Research capabilities microsite |
+| `/demos/<name>` | `public/demo-files/<name>.html` | Single-file client demos (tcpl-ccm, tcpl-audit-mentor, divisa, snapdeal, myntra). Mapped in `vercel.json`, `nginx.conf` and `vite.config.js`; keep all three in step. |
+
+`/demos/myntra` is the Myntra POC panel (image pilot, video QC, hallucination detection). It is built from the
+standalone panel into one file; images, videos and guideline docs stream from Google Drive ("anyone with the link"
+viewer access). Deep links: `#pilot`, `#video`, `#hall`.
 
 Routing is handled in `src/main.jsx` via a `window.location.pathname` switch — no React Router dependency.
 
