@@ -7,6 +7,7 @@
 | `/` | `src/App.jsx` | Main showcase — Content, Insights, Design, Videos, Social |
 | `/research` | `src/Research.jsx` | Research capabilities microsite |
 | `/demos/<name>` | `public/demo-files/<name>.html` | Single-file client demos (tcpl-ccm, tcpl-audit-mentor, divisa, snapdeal, myntra). Mapped in `vercel.json`, `nginx.conf` and `vite.config.js`; keep all three in step. |
+| `/demos/survey/` | `public/demos/survey/` | Survey Explorer (Axis physical security study): a built multi-file app with a sign-in, copied from the survey-explorer build (`dist/`). `/demos/survey` redirects to the trailing-slash URL because the app loads its files by relative path. Same three files as above. |
 
 `/demos/myntra` is the Myntra POC panel (image pilot, video QC, hallucination detection). It is built from the
 standalone panel into one file; images, videos and guideline docs stream from Google Drive ("anyone with the link"

@@ -1,0 +1,12 @@
+{
+  "client": {
+    "overview": true,
+    "profile": true,
+    "explore": true,
+    "compare": true,
+    "crosstab": true,
+    "respondents": false,
+    "method": true,
+    "assistant": true
+  }
+}

@@ -1,5 +1,9 @@
 {
+  "redirects": [
+    { "source": "/demos/survey", "destination": "/demos/survey/", "permanent": false }
+  ],
   "rewrites": [
+    { "source": "/demos/survey/", "destination": "/demos/survey/index.html" },
     { "source": "/demos/tcpl-ccm", "destination": "/demo-files/tcpl-ccm.html" },
     { "source": "/demos/tcpl-ccm/", "destination": "/demo-files/tcpl-ccm.html" },
     { "source": "/demos/tcpl-audit-mentor", "destination": "/demo-files/tcpl-audit-mentor.html" },
@@ -14,6 +18,11 @@
   ],
   "headers": [
     { "source": "/demo-files/(.*)", "headers": [
+      { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+      { "key": "Referrer-Policy", "value": "no-referrer" },
+      { "key": "Cache-Control", "value": "no-cache" }
+    ] },
+    { "source": "/demos/survey/(.*)", "headers": [
       { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
       { "key": "Referrer-Policy", "value": "no-referrer" },
       { "key": "Cache-Control", "value": "no-cache" }

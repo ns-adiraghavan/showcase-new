@@ -3,7 +3,10 @@ import react from "@vitejs/plugin-react";
 
 // Mirrors the /demos/* rewrites in vercel.json for `npm run dev` / `npm run preview`.
 const DEMOS = ["tcpl-ccm", "tcpl-audit-mentor", "divisa", "snapdeal", "myntra"];
-const demoRewrite = () => (req, _res, next) => {
+const demoRewrite = () => (req, res, next) => {
+  // Survey Explorer is a folder app (public/demos/survey); it needs the trailing slash.
+  if (req.url && /^\/demos\/survey(\?.*)?$/.test(req.url)) { res.statusCode = 302; res.setHeader("Location", "/demos/survey/"); return res.end(); }
+  if (req.url && /^\/demos\/survey\/(\?.*)?$/.test(req.url)) { req.url = "/demos/survey/index.html"; return next(); }
   const m = req.url && req.url.match(/^\/demos\/([^/?#]+)\/?(\?.*)?$/);
   if (m && DEMOS.includes(m[1])) req.url = `/demo-files/${m[1]}.html${m[2] || ""}`;
   next();

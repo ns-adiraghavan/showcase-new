@@ -1,0 +1,893 @@
+{
+ "study": "axis-ps-2026",
+ "source": "IT Connected Physical Security Study",
+ "synonyms": {
+  "multi-vendor": [
+   "multivendor",
+   "multi vendor",
+   "vendors",
+   "platforms"
+  ],
+  "cloud": [
+   "clould",
+   "saas",
+   "hosted",
+   "hybrid"
+  ],
+  "cyber": [
+   "cybersecurity",
+   "security leaders",
+   "ciso",
+   "infosec"
+  ],
+  "barriers": [
+   "blockers",
+   "obstacles",
+   "what stops",
+   "prevent"
+  ],
+  "challenges": [
+   "pain points",
+   "difficulties",
+   "problems",
+   "hardest"
+  ],
+  "ownership": [
+   "owns",
+   "responsible",
+   "accountability",
+   "who owns"
+  ],
+  "us": [
+   "usa",
+   "united states",
+   "america",
+   "american"
+  ]
+ },
+ "initialChips": 4,
+ "maxSuggestions": 5,
+ "threshold": 0.45,
+ "answers": [
+  {
+   "id": "challenges",
+   "text": "What are the biggest management challenges?",
+   "keywords": [
+    "challenges",
+    "hardest",
+    "management",
+    "factors"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Multi-vendor and platform management ranks highest at 65.9% very or extremely challenging (n=615).",
+   "detail": "Factors behind management challenges: Multi-vendor complexity or limited interoperability leads at 50.2% (n=615).",
+   "bars": [
+    {
+     "label": "Multi-vendor and platform management",
+     "pct": 65.9,
+     "n": 615
+    },
+    {
+     "label": "Cybersecurity, vulnerability and access management",
+     "pct": 60.5,
+     "n": 615
+    },
+    {
+     "label": "Enterprise systems integration, and scalability",
+     "pct": 49.4,
+     "n": 615
+    },
+    {
+     "label": "AI governance and oversight",
+     "pct": 49.1,
+     "n": 615
+    },
+    {
+     "label": "Compliance, audit and data governance",
+     "pct": 45.5,
+     "n": 615
+    }
+   ],
+   "barsLabel": "Management challenges by activity · Very or extremely challenging",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "Management challenges by activity",
+   "link": "#/explore?q=q6&metric=t2b&sort=desc",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q6&split=region&metric=t2b&sort=desc"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q6&split=leader&metric=t2b&sort=desc"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q6&metric=t2b&sort=desc&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "cloud_adoption",
+   "text": "How far along is cloud adoption?",
+   "keywords": [
+    "cloud",
+    "hybrid",
+    "on-premises",
+    "adoption",
+    "management model"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Hybrid environment with a mix of on-premises and cloud-managed systems ranks highest at 33.5% (n=615).",
+   "detail": "Management models in place or planned: Centrally managed on-premises systems leads at 84.6% (currently in place or already implemented) (n=615).",
+   "bars": [
+    {
+     "label": "Hybrid environment with a mix of on-premises and cloud-managed systems",
+     "pct": 33.5,
+     "n": 615
+    },
+    {
+     "label": "Primarily on-premises infrastructure with limited cloud-based capabilities",
+     "pct": 33.2,
+     "n": 615
+    },
+    {
+     "label": "Primarily cloud-managed environment with some on-premises infrastructure",
+     "pct": 18.4,
+     "n": 615
+    },
+    {
+     "label": "Entirely on-premises infrastructure managed internally",
+     "pct": 13.5,
+     "n": 615
+    },
+    {
+     "label": "Entirely cloud-managed environment",
+     "pct": 1.5,
+     "n": 615
+    }
+   ],
+   "barsLabel": "IT environment",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "IT environment",
+   "link": "#/explore?q=s7&metric=pct&sort=desc",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=s7&split=region&metric=pct&sort=desc"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=s7&split=leader&metric=pct&sort=desc"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=s7&metric=pct&sort=desc&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "ownership",
+   "text": "Who owns what in physical security?",
+   "keywords": [
+    "ownership",
+    "owns",
+    "responsibility",
+    "IT",
+    "functions"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Clearest ownership: Software and firmware management, where Information Technology is named by 90.6% (n=615).",
+   "detail": "Least settled: Product selection, procurement and investment approval, where the most common answer (Shared Responsibility) reaches only 32.7%.",
+   "bars": [
+    {
+     "label": "Software and firmware management: Information Technology",
+     "pct": 90.6,
+     "n": 615
+    },
+    {
+     "label": "Technology, network and cloud architecture: Information Technology",
+     "pct": 87,
+     "n": 615
+    },
+    {
+     "label": "Lifecycle, end-of-support and decommissioning: Shared Responsibility",
+     "pct": 75.9,
+     "n": 615
+    },
+    {
+     "label": "AI governance and oversight: Cybersecurity",
+     "pct": 61.1,
+     "n": 615
+    },
+    {
+     "label": "Operational monitoring and incident escalation: Shared Responsibility",
+     "pct": 58.5,
+     "n": 615
+    }
+   ],
+   "barsLabel": "Primary ownership by area · most common answer per area",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "Primary ownership by area",
+   "link": "#/explore?q=q11&metric=pct&chart=heatmap",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q11&split=region&metric=pct"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q11&split=leader&metric=pct"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q11&metric=pct&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "it_vs_cyber",
+   "text": "Where do IT and cyber leaders disagree most?",
+   "keywords": [
+    "IT",
+    "cyber",
+    "disagree",
+    "differ",
+    "leaders"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Largest significant gap: Business and security requirements (operations), IT Leaders 2.8% vs Security Leaders 57.0% (−54.2 pts).",
+   "detail": "130 of 304 measures differ significantly (95%, indicative).",
+   "bars": [
+    {
+     "label": "Business and security requirements (operations)",
+     "pct": 2.8,
+     "n": 317,
+     "note": "vs 57.0%"
+    },
+    {
+     "label": "Device onboarding, configuration and inventory (physical security)",
+     "pct": 2.5,
+     "n": 317,
+     "note": "vs 54.4%"
+    },
+    {
+     "label": "Product selection, procurement and investment approval (facilities)",
+     "pct": 2.5,
+     "n": 317,
+     "note": "vs 51.3%"
+    },
+    {
+     "label": "Data governance, compliance and audit (cybersecurity)",
+     "pct": 14.8,
+     "n": 317,
+     "note": "vs 61.1%"
+    },
+    {
+     "label": "Device onboarding, configuration and inventory (information technology)",
+     "pct": 79.5,
+     "n": 317,
+     "note": "vs 33.6%"
+    }
+   ],
+   "barsLabel": "IT Leaders (bars) vs Security Leaders",
+   "base": 615,
+   "baseLabel": "n = 317 vs 298",
+   "questionLabel": "Compare",
+   "link": "#/compare?a=leader:1&b=leader:2&sig=1",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q11&split=region&metric=pct"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q11&split=leader&metric=pct"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q11&metric=pct&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "multivendor_country",
+   "text": "Which countries struggle most with multi-vendor management?",
+   "keywords": [
+    "multi-vendor",
+    "countries",
+    "country",
+    "struggle",
+    "platform"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Spain is highest at 90.0% (n=40); United States is lowest at 45.7% (n=199).",
+   "detail": "Multi-vendor and platform management (very or extremely challenging): 65.9% across all respondents (n=615).",
+   "bars": [
+    {
+     "label": "Spain",
+     "pct": 90,
+     "n": 40
+    },
+    {
+     "label": "Germany",
+     "pct": 82.5,
+     "n": 40
+    },
+    {
+     "label": "South Korea",
+     "pct": 80.4,
+     "n": 51
+    },
+    {
+     "label": "France",
+     "pct": 80,
+     "n": 40
+    },
+    {
+     "label": "Japan",
+     "pct": 74.5,
+     "n": 51
+    }
+   ],
+   "barsLabel": "Multi-vendor and platform management (very or extremely challenging) by country (top 5 of 10)",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "Management challenges by activity",
+   "link": "#/explore?q=q6&split=country&metric=t2b&sort=desc&item=q6_6",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q6&split=region&metric=t2b&item=q6_6"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q6&split=leader&metric=t2b&item=q6_6"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q6&split=country&metric=t2b&item=q6_6&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "outcomes",
+   "text": "What are the outcomes of poor management?",
+   "keywords": [
+    "outcomes",
+    "consequences",
+    "impact",
+    "poor management"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Difficulty scaling and maintaining consistency across sites or regions ranks highest at 54.0% (n=615).",
+   "bars": [
+    {
+     "label": "Difficulty scaling and maintaining consistency across sites or regions",
+     "pct": 54,
+     "n": 615
+    },
+    {
+     "label": "Operational inefficiency or duplicated effort across functions",
+     "pct": 50.6,
+     "n": 615
+    },
+    {
+     "label": "Increased compliance, audit or regulatory risk",
+     "pct": 46.8,
+     "n": 615
+    },
+    {
+     "label": "Delayed maintenance, updates or replacement of physical security assets",
+     "pct": 46.8,
+     "n": 615
+    },
+    {
+     "label": "Delayed innovation or missed opportunities to create additional value",
+     "pct": 42.1,
+     "n": 615
+    }
+   ],
+   "barsLabel": "Outcomes of management challenges",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "Outcomes of management challenges",
+   "link": "#/explore?q=q8&metric=pct&sort=desc",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q8&split=region&metric=pct&sort=desc"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q8&split=leader&metric=pct&sort=desc"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q8&metric=pct&sort=desc&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "barriers",
+   "text": "What blocks cloud or hybrid management?",
+   "keywords": [
+    "barriers",
+    "blocks",
+    "cloud",
+    "hybrid",
+    "prevent"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Integration with existing systems ranks highest at 53.7% (named in top three) (n=615).",
+   "detail": "Barriers to cloud/hybrid management (all respondents): Limited internal skills or resources leads at 20.7% (ranked first) (n=615).",
+   "bars": [
+    {
+     "label": "Integration with existing systems",
+     "pct": 53.7,
+     "n": 615
+    },
+    {
+     "label": "Limited internal skills or resources",
+     "pct": 51.7,
+     "n": 615
+    },
+    {
+     "label": "Data residency or local-hosting requirements",
+     "pct": 50.2,
+     "n": 615
+    },
+    {
+     "label": "Internal policies restricting external cloud connectivity",
+     "pct": 41.8,
+     "n": 615
+    },
+    {
+     "label": "Limited partner implementation or support capability",
+     "pct": 38.2,
+     "n": 615
+    }
+   ],
+   "barsLabel": "Barriers to cloud/hybrid management (all respondents) (named in top three)",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "Barriers to cloud/hybrid management (all respondents)",
+   "link": "#/explore?q=q15_16&metric=top3&sort=desc",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q15_16&split=region&metric=top3&sort=desc"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q15_16&split=leader&metric=top3&sort=desc"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q15_16&metric=top3&sort=desc&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "planned",
+   "text": "What is planned in the next 12 months?",
+   "keywords": [
+    "planned",
+    "plans",
+    "next 12 months",
+    "future",
+    "roadmap"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Generate operational or business insights leads at 77.1% planned within the next 12 months (n=615).",
+   "detail": "12 areas compared; the lowest is Protect people, property and physical assets at 2.3%.",
+   "bars": [
+    {
+     "label": "Generate operational or business insights",
+     "pct": 77.1,
+     "n": 615
+    },
+    {
+     "label": "Automate operational actions or workflows",
+     "pct": 75.1,
+     "n": 615
+    },
+    {
+     "label": "Improve asset performance and maintenance",
+     "pct": 72.8,
+     "n": 615
+    },
+    {
+     "label": "Improve operational efficiency and resource utilization",
+     "pct": 34.8,
+     "n": 615
+    },
+    {
+     "label": "Support regulatory, audit or compliance requirements",
+     "pct": 24.9,
+     "n": 615
+    }
+   ],
+   "barsLabel": "Purposes of physical security: use and plans · Planned within the next 12 months",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "Purposes of physical security: use and plans",
+   "link": "#/explore?q=q2&metric=pct&chart=heatmap",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q2&split=region&metric=pct"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q2&split=leader&metric=pct"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q2&metric=pct&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "friction",
+   "text": "Where is the friction between functions?",
+   "keywords": [
+    "friction",
+    "conflict",
+    "between functions",
+    "tension"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Lack of shared governance and coordination ranks highest at 47.6% (n=615).",
+   "bars": [
+    {
+     "label": "Lack of shared governance and coordination",
+     "pct": 47.6,
+     "n": 615
+    },
+    {
+     "label": "Unclear decision rights, ownership or responsibility",
+     "pct": 47.5,
+     "n": 615
+    },
+    {
+     "label": "Different terminology, expertise or ways of working",
+     "pct": 41.1,
+     "n": 615
+    },
+    {
+     "label": "Inconsistent processes, policies or standards",
+     "pct": 40.5,
+     "n": 615
+    },
+    {
+     "label": "Different priorities or objectives across functions",
+     "pct": 38.4,
+     "n": 615
+    }
+   ],
+   "barsLabel": "Sources of friction between functions",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "Sources of friction between functions",
+   "link": "#/explore?q=q12&metric=pct&sort=desc",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q12&split=region&metric=pct&sort=desc"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q12&split=leader&metric=pct&sort=desc"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q12&metric=pct&sort=desc&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "benefits",
+   "text": "What benefits do leaders expect from collaboration?",
+   "keywords": [
+    "benefits",
+    "collaboration",
+    "expected",
+    "value"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Stronger cybersecurity and vulnerability management ranks highest at 62.3% (n=615).",
+   "bars": [
+    {
+     "label": "Stronger cybersecurity and vulnerability management",
+     "pct": 62.3,
+     "n": 615
+    },
+    {
+     "label": "Better device and software visibility and management",
+     "pct": 52,
+     "n": 615
+    },
+    {
+     "label": "Faster technology deployment and scalability across sites",
+     "pct": 50.9,
+     "n": 615
+    },
+    {
+     "label": "Better integration with enterprise systems",
+     "pct": 50.6,
+     "n": 615
+    },
+    {
+     "label": "Clearer ownership, accountability and governance",
+     "pct": 47.6,
+     "n": 615
+    }
+   ],
+   "barsLabel": "Benefits of stronger collaboration",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "Benefits of stronger collaboration",
+   "link": "#/explore?q=q13&metric=pct&sort=desc",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q13&split=region&metric=pct&sort=desc"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q13&split=leader&metric=pct&sort=desc"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q13&metric=pct&sort=desc&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "text": "How mature is governance by leader type?",
+   "keywords": [
+    "governance",
+    "maturity",
+    "approach",
+    "leader type"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Most common overall: Physical security monitoring and risk management are integrated into the organization's overall risk management, 36.7% (n=615).",
+   "detail": "Largest difference by leader type: An enterprise strategy and documented governance model are in place, Security Leaders 44.6% (n=298) vs IT Leaders 16.1% (n=317).",
+   "bars": [
+    {
+     "label": "Physical security monitoring and risk management are integrated into the organization's overall risk management",
+     "pct": 36.7,
+     "n": 615
+    },
+    {
+     "label": "An enterprise strategy and documented governance model are in place",
+     "pct": 29.9,
+     "n": 615
+    },
+    {
+     "label": "Physical security controls are actively monitored through regular inspections, audits and incident reporting",
+     "pct": 21,
+     "n": 615
+    },
+    {
+     "label": "Physical security is proactively managed and continuously improved",
+     "pct": 4.2,
+     "n": 615
+    },
+    {
+     "label": "A common strategy or set of standards are in place but are not consistently enforced",
+     "pct": 3.4,
+     "n": 615
+    }
+   ],
+   "barsLabel": "Approach to managing physical security · all respondents",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "Approach to managing physical security",
+   "link": "#/explore?q=q9&split=leader&chart=stacked",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q9&split=region"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q9&split=leader"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q9&split=leader&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "role_change",
+   "text": "How has the role of physical security changed in three years?",
+   "keywords": [
+    "role",
+    "changed",
+    "three years",
+    "shift",
+    "aligned"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "It has become more closely aligned with operational technology initiatives ranks highest at 35.9% (n=615).",
+   "bars": [
+    {
+     "label": "It has become more closely aligned with operational technology initiatives",
+     "pct": 35.9,
+     "n": 615
+    },
+    {
+     "label": "It has become more closely aligned with enterprise IT initiatives",
+     "pct": 18.5,
+     "n": 615
+    },
+    {
+     "label": "It has become part of broader digital transformation initiatives",
+     "pct": 14.8,
+     "n": 615
+    },
+    {
+     "label": "It has become more closely aligned with cybersecurity initiatives",
+     "pct": 14.5,
+     "n": 615
+    },
+    {
+     "label": "It remains primarily a facilities responsibility",
+     "pct": 9.3,
+     "n": 615
+    }
+   ],
+   "barsLabel": "How the role of physical security has changed",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "How the role of physical security has changed",
+   "link": "#/explore?q=q5&metric=pct&sort=desc",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q5&split=region&metric=pct&sort=desc"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q5&split=leader&metric=pct&sort=desc"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q5&metric=pct&sort=desc&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "actions",
+   "text": "What actions are organisations taking?",
+   "keywords": [
+    "actions",
+    "doing",
+    "steps",
+    "tactical",
+    "initiatives"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Strengthening cybersecurity and lifecycle-management ranks highest at 58.2% (n=615).",
+   "bars": [
+    {
+     "label": "Strengthening cybersecurity and lifecycle-management",
+     "pct": 58.2,
+     "n": 615
+    },
+    {
+     "label": "Strengthening data and AI governance",
+     "pct": 57.2,
+     "n": 615
+    },
+    {
+     "label": "Integrating physical security with enterprise IT management tools and processes",
+     "pct": 51.9,
+     "n": 615
+    },
+    {
+     "label": "Expanding cloud, edge or hybrid-management capabilities",
+     "pct": 51.7,
+     "n": 615
+    },
+    {
+     "label": "Modernizing legacy infrastructure and management architecture",
+     "pct": 51.1,
+     "n": 615
+    }
+   ],
+   "barsLabel": "Actions being taken",
+   "base": 615,
+   "baseLabel": "n = 615",
+   "questionLabel": "Actions being taken",
+   "link": "#/explore?q=q14&metric=pct&sort=desc",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=q14&split=region&metric=pct&sort=desc"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=q14&split=leader&metric=pct&sort=desc"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=q14&metric=pct&sort=desc&f.size=6,7"
+    }
+   ]
+  },
+  {
+   "id": "us_vs_rest",
+   "text": "How does the US differ from everyone else?",
+   "keywords": [
+    "US",
+    "United States",
+    "differ",
+    "rest of world",
+    "america"
+   ],
+   "source": "IT Connected Physical Security Study",
+   "headline": "Largest significant gap: C-level, United States 66.8% vs everyone except United States 16.8% (+50.0 pts).",
+   "detail": "110 of 295 measures differ significantly (95%, indicative).",
+   "bars": [
+    {
+     "label": "C-level",
+     "pct": 66.8,
+     "n": 199,
+     "note": "vs 16.8%"
+    },
+    {
+     "label": "Business and security requirements (physical security)",
+     "pct": 28.6,
+     "n": 199,
+     "note": "vs 61.1%"
+    },
+    {
+     "label": "Director",
+     "pct": 11.6,
+     "n": 199,
+     "note": "vs 43.8%"
+    },
+    {
+     "label": "Software and firmware management (shared or integrated governance)",
+     "pct": 37.7,
+     "n": 199,
+     "note": "vs 67.5%"
+    },
+    {
+     "label": "Multi-vendor and platform management (very or extremely challenging)",
+     "pct": 45.7,
+     "n": 199,
+     "note": "vs 75.5%"
+    }
+   ],
+   "barsLabel": "United States (bars) vs everyone except United States",
+   "base": 615,
+   "baseLabel": "n = 199 vs 416",
+   "questionLabel": "Compare",
+   "link": "#/compare?a=country:16&b=country:!16&sig=1",
+   "followUps": [
+    {
+     "label": "Split by region",
+     "link": "#/explore?q=s4&split=region&metric=pct"
+    },
+    {
+     "label": "Split by leader type",
+     "link": "#/explore?q=s4&split=leader&metric=pct"
+    },
+    {
+     "label": "Show only 20,000+ employees",
+     "link": "#/explore?q=s4&metric=pct&f.size=6,7"
+    }
+   ]
+  }
+ ]
+}

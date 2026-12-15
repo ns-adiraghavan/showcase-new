@@ -1,0 +1,2550 @@
+{
+ "slug": "axis-ps-2026",
+ "n": 615,
+ "questions": [
+  {
+   "id": "s1",
+   "type": "single",
+   "var": "s1",
+   "sourceTitle": "S1_In which country are you located?",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "Australia",
+     "fullLabel": "Australia",
+     "sourceLabel": "Australia"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Brazil",
+     "fullLabel": "Brazil",
+     "sourceLabel": "Brazil",
+     "empty": true
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "Canada",
+     "fullLabel": "Canada",
+     "sourceLabel": "Canada",
+     "empty": true
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "China",
+     "fullLabel": "China",
+     "sourceLabel": "China",
+     "empty": true
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "France",
+     "fullLabel": "France",
+     "sourceLabel": "France"
+    },
+    {
+     "key": "6",
+     "code": 6,
+     "label": "Germany",
+     "fullLabel": "Germany",
+     "sourceLabel": "Germany"
+    },
+    {
+     "key": "7",
+     "code": 7,
+     "label": "India",
+     "fullLabel": "India",
+     "sourceLabel": "India",
+     "empty": true
+    },
+    {
+     "key": "8",
+     "code": 8,
+     "label": "Italy",
+     "fullLabel": "Italy",
+     "sourceLabel": "Italy"
+    },
+    {
+     "key": "9",
+     "code": 9,
+     "label": "Japan",
+     "fullLabel": "Japan",
+     "sourceLabel": "Japan"
+    },
+    {
+     "key": "10",
+     "code": 10,
+     "label": "Mexico",
+     "fullLabel": "Mexico",
+     "sourceLabel": "Mexico",
+     "empty": true
+    },
+    {
+     "key": "11",
+     "code": 11,
+     "label": "The Netherlands",
+     "fullLabel": "The Netherlands",
+     "sourceLabel": "The Netherlands",
+     "empty": true
+    },
+    {
+     "key": "12",
+     "code": 12,
+     "label": "Singapore",
+     "fullLabel": "Singapore",
+     "sourceLabel": "Singapore"
+    },
+    {
+     "key": "13",
+     "code": 13,
+     "label": "South Korea",
+     "fullLabel": "South Korea",
+     "sourceLabel": "South Korea",
+     "abbr": "S. Korea"
+    },
+    {
+     "key": "14",
+     "code": 14,
+     "label": "Spain",
+     "fullLabel": "Spain",
+     "sourceLabel": "Spain"
+    },
+    {
+     "key": "15",
+     "code": 15,
+     "label": "United Kingdom",
+     "fullLabel": "United Kingdom",
+     "sourceLabel": "United Kingdom",
+     "abbr": "UK"
+    },
+    {
+     "key": "16",
+     "code": 16,
+     "label": "United States",
+     "fullLabel": "United States",
+     "sourceLabel": "United States",
+     "abbr": "US"
+    },
+    {
+     "key": "17",
+     "code": 17,
+     "label": "Other country (please specify):",
+     "fullLabel": "Other country (please specify):",
+     "sourceLabel": "Other country (please specify):",
+     "empty": true
+    }
+   ],
+   "text": "In which country are you located?",
+   "shortTitle": "Country",
+   "section": "Respondent profile"
+  },
+  {
+   "id": "hids1",
+   "type": "single",
+   "var": "hids1",
+   "sourceTitle": "HidS1 - Hidden question based on S1.",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "North America",
+     "fullLabel": "North America",
+     "sourceLabel": "North America"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "EMEA",
+     "fullLabel": "EMEA",
+     "sourceLabel": "EMEA"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "APAC",
+     "fullLabel": "APAC",
+     "sourceLabel": "APAC"
+    }
+   ],
+   "text": "Region (derived from S1)",
+   "shortTitle": "Region",
+   "section": "Respondent profile"
+  },
+  {
+   "id": "s2",
+   "type": "single",
+   "var": "s2",
+   "sourceTitle": "S2_Using your best estimate, how many employees work for your organization worldwide?",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "2 to 99 employees",
+     "fullLabel": "2 to 99 employees",
+     "sourceLabel": "2 to 99 employees",
+     "empty": true
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "100 to 499 employees",
+     "fullLabel": "100 to 499 employees",
+     "sourceLabel": "100 to 499 employees",
+     "empty": true
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "500 to 999 employees",
+     "fullLabel": "500 to 999 employees",
+     "sourceLabel": "500 to 999 employees",
+     "empty": true
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "1,000-4,999",
+     "fullLabel": "1,000 to 4,999 employees",
+     "sourceLabel": "1,000 to 4,999 employees"
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "5,000-19,999",
+     "fullLabel": "5,000 to 19,999 employees",
+     "sourceLabel": "5,000 to 19,999 employees"
+    },
+    {
+     "key": "6",
+     "code": 6,
+     "label": "20,000-49,999",
+     "fullLabel": "20,000 to 49,999 employees",
+     "sourceLabel": "20,000 to 49,999 employees"
+    },
+    {
+     "key": "7",
+     "code": 7,
+     "label": "50,000+",
+     "fullLabel": "50,000 or more employees",
+     "sourceLabel": "50,000 or more employees"
+    },
+    {
+     "key": "98",
+     "code": 98,
+     "label": "Don't know",
+     "fullLabel": "Don't know",
+     "sourceLabel": "Don't know",
+     "dk": true,
+     "empty": true
+    }
+   ],
+   "text": "Using your best estimate, how many employees work for your organization worldwide?",
+   "shortTitle": "Company size",
+   "section": "Respondent profile"
+  },
+  {
+   "id": "s3",
+   "type": "single",
+   "var": "s3",
+   "sourceTitle": "S3_Which of the following best describes the industry to which your organization belongs?",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "Banking & Finance",
+     "fullLabel": "Banking & Finance",
+     "sourceLabel": "Banking & Finance"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Cities and Municipal services",
+     "fullLabel": "Cities and Municipal services (e.g., public safety, police, urban traffic, public buildings, city IoT infrastructure..)",
+     "sourceLabel": "Cities and Municipal services (e.g., public safety, police, urban traffic, public buildings, city IoT infrastructure..)",
+     "abbr": "Cities & municipal"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "Commercial real estate",
+     "fullLabel": "Commercial real estate",
+     "sourceLabel": "Commercial real estate"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "Critical infrastructure",
+     "fullLabel": "Critical infrastructure (e.g., power & energy, oil & gas, mining, water & waste management)",
+     "sourceLabel": "Critical infrastructure (e.g., power & energy, oil & gas, mining, water & waste management)",
+     "abbr": "Critical infra."
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "Education",
+     "fullLabel": "Education",
+     "sourceLabel": "Education"
+    },
+    {
+     "key": "6",
+     "code": 6,
+     "label": "Government",
+     "fullLabel": "Government (e.g., military, prison and correction facilities, homeland security and border protection,..)",
+     "sourceLabel": "Government (e.g., military, prison and correction facilities, homeland security and boarder protection,..)"
+    },
+    {
+     "key": "7",
+     "code": 7,
+     "label": "Healthcare",
+     "fullLabel": "Healthcare (e.g., hospitals, health centers and clinics etc.)",
+     "sourceLabel": "Healthcare (e.g., hospitals, health centers and clinics etc.)"
+    },
+    {
+     "key": "8",
+     "code": 8,
+     "label": "Hospitality",
+     "fullLabel": "Hospitality (e.g., hotels, travel and tourism, recreation, restaurants etc.)",
+     "sourceLabel": "Hospitality (e.g., hotels, travel and tourism, recreation, restaurants etc.)"
+    },
+    {
+     "key": "9",
+     "code": 9,
+     "label": "Industrial & manufacturing",
+     "fullLabel": "Industrial & manufacturing (e.g., automotive, machinery and equipment, agriculture and food processing etc.)",
+     "sourceLabel": "Industrial & manufacturing (e.g., automotive, machinery and equipment, agriculture and food processing etc.)",
+     "abbr": "Industrial & mfg."
+    },
+    {
+     "key": "10",
+     "code": 10,
+     "label": "Retail",
+     "fullLabel": "Retail",
+     "sourceLabel": "Retail"
+    },
+    {
+     "key": "11",
+     "code": 11,
+     "label": "Technology and IT",
+     "fullLabel": "Technology and IT (e.g., data centers, telecommunications and media, cloud computing and internet services etc.)",
+     "sourceLabel": "Technology and IT (e.g., data centers, telecommunications and media, cloud computing and internet services etc.)",
+     "abbr": "Technology & IT"
+    },
+    {
+     "key": "12",
+     "code": 12,
+     "label": "Transportation",
+     "fullLabel": "Transportation (e.g., public transport, cargo and logistics, maritime, traffic, aviation etc.)",
+     "sourceLabel": "Transportation (e.g., public transport, cargo and logistics, maritime, traffic, aviation etc.)"
+    },
+    {
+     "key": "13",
+     "code": 13,
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "empty": true
+    }
+   ],
+   "text": "Which of the following best describes the industry to which your organization belongs?",
+   "shortTitle": "Industry",
+   "section": "Respondent profile"
+  },
+  {
+   "id": "s4",
+   "type": "single",
+   "var": "s4",
+   "sourceTitle": "S4_Which title best describes your position at your organization?",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "C-level",
+     "fullLabel": "C-level executive (e.g., CEO, CTO)",
+     "sourceLabel": "C-level executive (e.g., CEO, CTO)"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "VP",
+     "fullLabel": "Vice president (in charge of one/several large departments)",
+     "sourceLabel": "Vice president (in charge of one/several large departments)"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "Director",
+     "fullLabel": "Director (manage a team of managers and high-level contributors)",
+     "sourceLabel": "Director (manage a team of managers and high-level contributors)"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "Manager",
+     "fullLabel": "Manager (manage a team of functional practitioners)",
+     "sourceLabel": "Manager (manage a team of functional practitioners)",
+     "empty": true
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "Project manager",
+     "fullLabel": "Project manager (manage ad hoc project teams)",
+     "sourceLabel": "Project manager (manage ad hoc project teams)",
+     "empty": true
+    },
+    {
+     "key": "6",
+     "code": 6,
+     "label": "Full-time practitioner",
+     "fullLabel": "Full-time practitioner (work within a team or as an individual contributor)",
+     "sourceLabel": "Full-time practitioner (work within a team or as an individual contributor)",
+     "empty": true
+    },
+    {
+     "key": "7",
+     "code": 7,
+     "label": "Part-time practitioner",
+     "fullLabel": "Part-time practitioner (work within a team or as an individual contributor)",
+     "sourceLabel": "Part-time practitioner (work within a team or as an individual contributor)",
+     "empty": true
+    },
+    {
+     "key": "8",
+     "code": 8,
+     "label": "Outside consultant",
+     "fullLabel": "Outside consultant",
+     "sourceLabel": "Outside consultant",
+     "empty": true
+    },
+    {
+     "key": "9",
+     "code": 9,
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "empty": true
+    }
+   ],
+   "text": "Which title best describes your position at your organization?",
+   "shortTitle": "Seniority",
+   "section": "Respondent profile"
+  },
+  {
+   "id": "s5",
+   "type": "single",
+   "var": "s5",
+   "sourceTitle": "S5_Which of the following best describes your current department?",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "Finance/accounting",
+     "fullLabel": "Finance/accounting",
+     "sourceLabel": "Finance/accounting",
+     "empty": true
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Human resources/training",
+     "fullLabel": "Human resources/training",
+     "sourceLabel": "Human resources/training",
+     "empty": true
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "IT",
+     "fullLabel": "IT",
+     "sourceLabel": "IT"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "Marketing/advertising",
+     "fullLabel": "Marketing/advertising",
+     "sourceLabel": "Marketing/advertising",
+     "empty": true
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "Physical security operations",
+     "fullLabel": "Physical security operations",
+     "sourceLabel": "Physical security operations",
+     "empty": true
+    },
+    {
+     "key": "6",
+     "code": 6,
+     "label": "Cyber security",
+     "fullLabel": "Cyber security",
+     "sourceLabel": "Cyber security"
+    },
+    {
+     "key": "7",
+     "code": 7,
+     "label": "Facilities Management",
+     "fullLabel": "Facilities Management",
+     "sourceLabel": "Facilities Management",
+     "empty": true
+    },
+    {
+     "key": "8",
+     "code": 8,
+     "label": "Sales",
+     "fullLabel": "Sales",
+     "sourceLabel": "Sales",
+     "empty": true
+    },
+    {
+     "key": "9",
+     "code": 9,
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "empty": true
+    }
+   ],
+   "text": "Which of the following best describes your current department?",
+   "shortTitle": "Department",
+   "section": "Respondent profile"
+  },
+  {
+   "id": "hids5",
+   "type": "single",
+   "var": "hids5",
+   "sourceTitle": "HidS5 - Hidden question based on S5.",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "IT Leaders",
+     "fullLabel": "IT Leaders",
+     "sourceLabel": "IT Leaders"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Security Leaders",
+     "fullLabel": "Security Leaders",
+     "sourceLabel": "Security Leaders"
+    }
+   ],
+   "text": "Leader type (derived from S5)",
+   "shortTitle": "Leader type",
+   "section": "Respondent profile"
+  },
+  {
+   "id": "s6",
+   "type": "single",
+   "var": "s6",
+   "sourceTitle": "S6_When it comes to physical security at your organization, what is your level of responsibility when it comes to strategy, governance, and management?",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "I am the final decision-maker for strategy, governance, or management",
+     "fullLabel": "I am the final decision-maker for strategy, governance, or management",
+     "sourceLabel": "I am the final decision-maker for strategy, governance, or management",
+     "abbr": "Final decision-maker"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "I am part of a team that makes decisions regarding what is used or implemented",
+     "fullLabel": "I am part of a team that makes decisions regarding what is used or implemented",
+     "sourceLabel": "I am part of a team that makes decisions regarding what is used or implemented",
+     "abbr": "Part of decision team"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "I influence decisions related to the implementation of technologies, systems, or their supporting infrastructure",
+     "fullLabel": "I influence decisions related to the implementation of technologies, systems, or their supporting infrastructure",
+     "sourceLabel": "I influence decisions related to the implementation of technologies, systems, or their supporting infrastructure",
+     "abbr": "Influencer"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "I am responsible for the implementation, management, or operational oversight",
+     "fullLabel": "I am responsible for the implementation, management, or operational oversight",
+     "sourceLabel": "I am responsible for the implementation, management, or operational oversight",
+     "abbr": "Implementation"
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "I am not involved in decisions or operations",
+     "fullLabel": "I am not involved in decisions or operations",
+     "sourceLabel": "I am not involved in decisions or operations",
+     "empty": true
+    },
+    {
+     "key": "6",
+     "code": 6,
+     "label": "My organization does not currently deploy physical security solutions",
+     "fullLabel": "My organization does not currently deploy physical security solutions",
+     "sourceLabel": "My organization does not currently deploy physical security solutions",
+     "empty": true
+    },
+    {
+     "key": "7",
+     "code": 7,
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "empty": true
+    },
+    {
+     "key": "98",
+     "code": 98,
+     "label": "Don’t know/does not apply",
+     "fullLabel": "Don’t know/does not apply",
+     "sourceLabel": "Don’t know/does not apply",
+     "dk": true,
+     "empty": true
+    }
+   ],
+   "text": "When it comes to physical security at your organization, what is your level of responsibility when it comes to strategy, governance, and management?",
+   "shortTitle": "Decision role",
+   "section": "Respondent profile"
+  },
+  {
+   "id": "s7",
+   "type": "single",
+   "var": "s7",
+   "sourceTitle": "S7_What best describes your organization’s current IT environment with regards to physical security?",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "Entirely on-premises infrastructure managed internally",
+     "fullLabel": "Entirely on-premises infrastructure managed internally",
+     "sourceLabel": "Entirely on-premises infrastructure managed internally",
+     "abbr": "Entirely on-prem"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Primarily on-premises infrastructure with limited cloud-based capabilities",
+     "fullLabel": "Primarily on-premises infrastructure with limited cloud-based capabilities",
+     "sourceLabel": "Primarily on-premises infrastructure with limited cloud-based capabilities",
+     "abbr": "Primarily on-prem"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "Hybrid environment with a mix of on-premises and cloud-managed systems",
+     "fullLabel": "Hybrid environment with a mix of on-premises and cloud-managed systems",
+     "sourceLabel": "Hybrid environment with a mix of on-premises and cloud-managed systems",
+     "abbr": "Hybrid"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "Primarily cloud-managed environment with some on-premises infrastructure",
+     "fullLabel": "Primarily cloud-managed environment with some on-premises infrastructure",
+     "sourceLabel": "Primarily cloud-managed environment with some on-premises infrastructure",
+     "abbr": "Primarily cloud"
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "Entirely cloud-managed environment",
+     "fullLabel": "Entirely cloud-managed environment",
+     "sourceLabel": "Entirely cloud-managed environment",
+     "abbr": "Entirely cloud"
+    },
+    {
+     "key": "98",
+     "code": 98,
+     "label": "Don’t know",
+     "fullLabel": "Don’t know",
+     "sourceLabel": "Don’t know",
+     "dk": true,
+     "empty": true
+    }
+   ],
+   "text": "What best describes your organization’s current IT environment with regards to physical security?",
+   "shortTitle": "IT environment",
+   "section": "Respondent profile"
+  },
+  {
+   "id": "q1",
+   "type": "multi",
+   "sourceTitle": "Q1_Which of the following physical security solutions are currently deployed within your organization?",
+   "options": [
+    {
+     "key": "q1_1",
+     "var": "q1_1",
+     "code": 1,
+     "label": "Video surveillance / network cameras",
+     "fullLabel": "Video surveillance / network cameras (e.g., IP security cameras...)",
+     "sourceLabel": "Video surveillance / network cameras (e.g., IP security cameras...)",
+     "sourceVarLabel": "Q1_Which of the following physical security solutions are currently deployed within your organization?  - Video surveillance / network cameras (e.g., IP security cameras...)"
+    },
+    {
+     "key": "q1_2",
+     "var": "q1_2",
+     "code": 1,
+     "label": "Physical access control systems",
+     "fullLabel": "Physical access control systems (e.g., badge readers, keycard systems,..)",
+     "sourceLabel": "Physical access control systems (e.g., badge readers, keycard systems,..)",
+     "sourceVarLabel": "Q1_Which of the following physical security solutions are currently deployed within your organization?  - Physical access control systems (e.g., badge readers, keycard systems,..)"
+    },
+    {
+     "key": "q1_3",
+     "var": "q1_3",
+     "code": 1,
+     "label": "Video management systems (VMS)",
+     "fullLabel": "Video management systems (VMS) (e.g., software used to view, manage,..)",
+     "sourceLabel": "Video management systems (VMS) (e.g., software used to view, manage,..)",
+     "sourceVarLabel": "Q1_Which of the following physical security solutions are currently deployed within your organization?  - Video management systems (VMS) (e.g., software used to view, manage,..)"
+    },
+    {
+     "key": "q1_4",
+     "var": "q1_4",
+     "code": 1,
+     "label": "Intercom and communication systems",
+     "fullLabel": "Intercom and communication systems (e.g., video intercoms, door-entry..)",
+     "sourceLabel": "Intercom and communication systems (e.g., video intercoms, door-entry..)",
+     "sourceVarLabel": "Q1_Which of the following physical security solutions are currently deployed within your organization?  - Intercom and communication systems (e.g., video intercoms, door-entry..)"
+    },
+    {
+     "key": "q1_5",
+     "var": "q1_5",
+     "code": 1,
+     "label": "Environmental monitoring or occupancy detection",
+     "fullLabel": "Environmental monitoring or occupancy detection (e.g., motion sensors,..)",
+     "sourceLabel": "Environmental monitoring or occupancy detection (e.g., motion sensors,..)",
+     "sourceVarLabel": "Q1_Which of the following physical security solutions are currently deployed within your organization?  - Environmental monitoring or occupancy detection (e.g., motion sensors,..)"
+    },
+    {
+     "key": "q1_6",
+     "var": "q1_6",
+     "code": 1,
+     "label": "Perimeter protection systems",
+     "fullLabel": "Perimeter protection systems (e.g., fence intrusion detection,..)",
+     "sourceLabel": "Perimeter protection systems (e.g., fence intrusion detection,..)",
+     "sourceVarLabel": "Q1_Which of the following physical security solutions are currently deployed within your organization?  - Perimeter protection systems (e.g., fence intrusion detection,..)"
+    },
+    {
+     "key": "q1_7",
+     "var": "q1_7",
+     "code": 1,
+     "label": "Intrusion/burglar alarm systems",
+     "fullLabel": "Intrusion/burglar alarm systems",
+     "sourceLabel": "Intrusion/burglar alarm systems",
+     "sourceVarLabel": "Q1_Which of the following physical security solutions are currently deployed within your organization?  - Intrusion/burglar alarm systems"
+    },
+    {
+     "key": "q1_8",
+     "var": "q1_8",
+     "code": 1,
+     "label": "Video and Audio analytics",
+     "fullLabel": "Video and Audio analytics (e.g., object detection, intrusion..)",
+     "sourceLabel": "Video and Audio analytics (e.g., object detection, intrusion..)",
+     "sourceVarLabel": "Q1_Which of the following physical security solutions are currently deployed within your organization?  - Video and Audio analytics (e.g., object detection, intrusion..)"
+    },
+    {
+     "key": "q1_9",
+     "var": "q1_9",
+     "code": 1,
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "sourceVarLabel": "Q1_Which of the following physical security solutions are currently deployed within your organization?  - Other (please specify):",
+     "empty": true
+    },
+    {
+     "key": "q1_10",
+     "var": "q1_10",
+     "code": 1,
+     "label": "None of the above",
+     "fullLabel": "None of the above",
+     "sourceLabel": "None of the above",
+     "sourceVarLabel": "Q1_Which of the following physical security solutions are currently deployed within your organization?  - None of the above",
+     "empty": true
+    }
+   ],
+   "text": "Which of the following physical security solutions are currently deployed within your organization?",
+   "shortTitle": "Physical security solutions deployed",
+   "section": "Deployment and purpose"
+  },
+  {
+   "id": "q2",
+   "type": "grid",
+   "sourceTitle": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for?",
+   "items": [
+    {
+     "key": "q2_1",
+     "var": "q2_1",
+     "label": "Protect people, property and physical assets",
+     "fullLabel": "Protect people, property and physical assets",
+     "sourceLabel": "Protect people, property and physical assets",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Protect people, property and physical assets"
+    },
+    {
+     "key": "q2_2",
+     "var": "q2_2",
+     "label": "Control and monitor physical access",
+     "fullLabel": "Control and monitor physical access",
+     "sourceLabel": "Control and monitor physical access",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Control and monitor physical access"
+    },
+    {
+     "key": "q2_3",
+     "var": "q2_3",
+     "label": "Investigate incidents and provide evidence",
+     "fullLabel": "Investigate incidents and provide evidence",
+     "sourceLabel": "Investigate incidents and provide evidence",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Investigate incidents and provide evidence"
+    },
+    {
+     "key": "q2_4",
+     "var": "q2_4",
+     "label": "Improve safety and reduce organizational risk",
+     "fullLabel": "Improve safety and reduce organizational risk",
+     "sourceLabel": "Improve safety and reduce organizational risk",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Improve safety and reduce organizational risk"
+    },
+    {
+     "key": "q2_5",
+     "var": "q2_5",
+     "label": "Support regulatory, audit or compliance requirements",
+     "fullLabel": "Support regulatory, audit or compliance requirements",
+     "sourceLabel": "Support regulatory, audit or compliance requirements",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Support regulatory, audit or compliance requirements"
+    },
+    {
+     "key": "q2_6",
+     "var": "q2_6",
+     "label": "Monitor buildings, sites and physical operations",
+     "fullLabel": "Monitor buildings, sites and physical operations",
+     "sourceLabel": "Monitor buildings, sites and physical operations",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Monitor buildings, sites and physical operations"
+    },
+    {
+     "key": "q2_7",
+     "var": "q2_7",
+     "label": "Improve operational efficiency and resource utilization",
+     "fullLabel": "Improve operational efficiency and resource utilization",
+     "sourceLabel": "Improve operational efficiency and resource utilization",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Improve operational efficiency and resource utilization"
+    },
+    {
+     "key": "q2_8",
+     "var": "q2_8",
+     "label": "Manage customer, employee or visitor experiences",
+     "fullLabel": "Manage customer, employee or visitor experiences",
+     "sourceLabel": "Manage customer, employee or visitor experiences",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Manage customer, employee or visitor experiences"
+    },
+    {
+     "key": "q2_9",
+     "var": "q2_9",
+     "label": "Automate operational actions or workflows",
+     "fullLabel": "Automate operational actions or workflows",
+     "sourceLabel": "Automate operational actions or workflows",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Automate operational actions or workflows"
+    },
+    {
+     "key": "q2_10",
+     "var": "q2_10",
+     "label": "Generate operational or business insights",
+     "fullLabel": "Generate operational or business insights",
+     "sourceLabel": "Generate operational or business insights",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Generate operational or business insights"
+    },
+    {
+     "key": "q2_11",
+     "var": "q2_11",
+     "label": "Improve asset performance and maintenance",
+     "fullLabel": "Improve asset performance and maintenance",
+     "sourceLabel": "Improve asset performance and maintenance",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Improve asset performance and maintenance"
+    },
+    {
+     "key": "q2_12",
+     "var": "q2_12",
+     "label": "Risk mitigation and insurance coverage",
+     "fullLabel": "Risk mitigation and insurance coverage",
+     "sourceLabel": "Risk mitigation and insurance coverage",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Risk mitigation and insurance coverage"
+    },
+    {
+     "key": "q2_13",
+     "var": "q2_13",
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "sourceVarLabel": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Other (please specify):",
+     "empty": true
+    }
+   ],
+   "scale": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "In use today",
+     "fullLabel": "In use today",
+     "sourceLabel": "In use today"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Planned within the next 12 months",
+     "fullLabel": "Planned within the next 12 months",
+     "sourceLabel": "Planned within the next 12 months"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "Planned in more than 12 months",
+     "fullLabel": "Planned in more than 12 months",
+     "sourceLabel": "Planned in more than 12 months"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "No plans",
+     "fullLabel": "No plans",
+     "sourceLabel": "No plans"
+    },
+    {
+     "key": "98",
+     "code": 98,
+     "label": "Don’t know/does not apply",
+     "fullLabel": "Don’t know/does not apply",
+     "sourceLabel": "Don’t know/does not apply",
+     "dk": true
+    }
+   ],
+   "text": "Which of the following purposes does your organization currently use, or plan to use physical security for?",
+   "shortTitle": "Purposes of physical security: use and plans",
+   "section": "Deployment and purpose"
+  },
+  {
+   "id": "q3",
+   "type": "grid",
+   "sourceTitle": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security?",
+   "items": [
+    {
+     "key": "q3_1",
+     "var": "q3_1",
+     "label": "Technology, network, and cloud architecture",
+     "fullLabel": "Technology, network, and cloud architecture",
+     "sourceLabel": "Technology, network, and cloud architecture",
+     "sourceVarLabel": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Technology, network, and cloud architecture"
+    },
+    {
+     "key": "q3_2",
+     "var": "q3_2",
+     "label": "Device onboarding, configuration and integration",
+     "fullLabel": "Device onboarding, configuration and integration",
+     "sourceLabel": "Device onboarding, configuration and integration",
+     "sourceVarLabel": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Device onboarding, configuration and integration"
+    },
+    {
+     "key": "q3_3",
+     "var": "q3_3",
+     "label": "Cybersecurity, vulnerability, and access management",
+     "fullLabel": "Cybersecurity, vulnerability, and access management",
+     "sourceLabel": "Cybersecurity, vulnerability, and access management",
+     "sourceVarLabel": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Cybersecurity, vulnerability, and access management"
+    },
+    {
+     "key": "q3_4",
+     "var": "q3_4",
+     "label": "Software and firmware management",
+     "fullLabel": "Software and firmware management",
+     "sourceLabel": "Software and firmware management",
+     "sourceVarLabel": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Software and firmware management"
+    },
+    {
+     "key": "q3_5",
+     "var": "q3_5",
+     "label": "Operational monitoring and service management",
+     "fullLabel": "Operational monitoring and service management",
+     "sourceLabel": "Operational monitoring and service management",
+     "sourceVarLabel": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Operational monitoring and service management"
+    },
+    {
+     "key": "q3_6",
+     "var": "q3_6",
+     "label": "Data governance, compliance, and risk management",
+     "fullLabel": "Data governance, compliance, and risk management",
+     "sourceLabel": "Data governance, compliance, and risk management",
+     "sourceVarLabel": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Data governance, compliance, and risk management"
+    },
+    {
+     "key": "q3_7",
+     "var": "q3_7",
+     "label": "Asset lifecycle planning, replacement, and decommissioning",
+     "fullLabel": "Asset lifecycle planning, replacement, and decommissioning",
+     "sourceLabel": "Asset lifecycle planning, replacement, and decommissioning",
+     "sourceVarLabel": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Asset lifecycle planning, replacement, and decommissioning"
+    },
+    {
+     "key": "q3_8",
+     "var": "q3_8",
+     "label": "AI governance and oversight",
+     "fullLabel": "AI governance and oversight",
+     "sourceLabel": "AI governance and oversight",
+     "sourceVarLabel": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - AI governance and oversight"
+    }
+   ],
+   "scale": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "Not involved",
+     "fullLabel": "Not involved",
+     "sourceLabel": "Not involved"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Consulted or informed",
+     "fullLabel": "Consulted or informed",
+     "sourceLabel": "Consulted of Informed"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "Sets standards or provides supporting services",
+     "fullLabel": "Sets standards or provides supporting services",
+     "sourceLabel": "Sets standards or provides supporting services"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "Shares responsibility with other functions",
+     "fullLabel": "Shares responsibility with other functions",
+     "sourceLabel": "Shares responsibility with other functions"
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "Holds primary responsibility",
+     "fullLabel": "Holds primary responsibility",
+     "sourceLabel": "Holds primary responsibility"
+    },
+    {
+     "key": "98",
+     "code": 98,
+     "label": "Don’t know/does not apply",
+     "fullLabel": "Don’t know/does not apply",
+     "sourceLabel": "Don’t know/does not apply",
+     "dk": true
+    }
+   ],
+   "t2b": [
+    4,
+    5
+   ],
+   "t2bLabel": "Shares or holds responsibility",
+   "text": "What level of involvement does your organization’s IT function currently have in each of the following areas of physical security?",
+   "shortTitle": "IT involvement by area",
+   "section": "Deployment and purpose"
+  },
+  {
+   "id": "q4",
+   "type": "grid",
+   "sourceTitle": "Q4_Which of the following statements best describes your organization’s primary management model for physical security?",
+   "items": [
+    {
+     "key": "q4_1",
+     "var": "q4_1",
+     "label": "Individually managed systems with limited central visibility",
+     "fullLabel": "Individually managed systems with limited central visibility",
+     "sourceLabel": "Individually managed systems with limited central visibility",
+     "sourceVarLabel": "Q4_Which of the following statements best describes your organization’s primary management model for physical security? - Individually managed systems with limited central visibility"
+    },
+    {
+     "key": "q4_2",
+     "var": "q4_2",
+     "label": "Centrally managed on-premises systems",
+     "fullLabel": "Centrally managed on-premises systems",
+     "sourceLabel": "Centrally managed on-premises systems",
+     "sourceVarLabel": "Q4_Which of the following statements best describes your organization’s primary management model for physical security? - Centrally managed on-premises systems"
+    },
+    {
+     "key": "q4_3",
+     "var": "q4_3",
+     "label": "Centrally managed cloud-based systems",
+     "fullLabel": "Centrally managed cloud-based systems",
+     "sourceLabel": "Centrally managed cloud-based systems",
+     "sourceVarLabel": "Q4_Which of the following statements best describes your organization’s primary management model for physical security? - Centrally managed cloud-based systems"
+    },
+    {
+     "key": "q4_4",
+     "var": "q4_4",
+     "label": "Centrally managed hybrid environments",
+     "fullLabel": "Centrally managed hybrid environments",
+     "sourceLabel": "Centrally managed hybrid environments",
+     "sourceVarLabel": "Q4_Which of the following statements best describes your organization’s primary management model for physical security? - Centrally managed hybrid environments"
+    },
+    {
+     "key": "q4_5",
+     "var": "q4_5",
+     "label": "Multiple management models depending on business requirements",
+     "fullLabel": "Multiple management models depending on business requirements",
+     "sourceLabel": "Multiple management models depending on business requirements",
+     "sourceVarLabel": "Q4_Which of the following statements best describes your organization’s primary management model for physical security? - Multiple management models depending on business requirements"
+    }
+   ],
+   "scale": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "Currently in place or already implemented",
+     "fullLabel": "Currently in place or already implemented",
+     "sourceLabel": "Currently in place or already implemented"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Planned or planning to implement",
+     "fullLabel": "Planned or planning to implement",
+     "sourceLabel": "Planned or planning to implement"
+    },
+    {
+     "key": "98",
+     "code": 98,
+     "label": "Don’t know/does not apply",
+     "fullLabel": "Don’t know/does not apply",
+     "sourceLabel": "Don’t know/does not apply",
+     "dk": true
+    }
+   ],
+   "text": "Which of the following statements best describes your organization’s primary management model for physical security?",
+   "shortTitle": "Management models in place or planned",
+   "section": "Deployment and purpose",
+   "note": "The question stem says 'best describes', but it was answered as a grid: each management model is marked in place, planned, or don't know. Labelled as in the data."
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "var": "q5",
+   "sourceTitle": "Q5_Comparing three years ago to now, how has the role of physical security changed within your organization?",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "It remains primarily a physical security responsibility",
+     "fullLabel": "It remains primarily a physical security responsibility",
+     "sourceLabel": "It remains primarily a physical security responsibility"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "It remains primarily an operations responsibility",
+     "fullLabel": "It remains primarily an operations responsibility",
+     "sourceLabel": "It remains primarily an operations responsibility"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "It remains primarily a facilities responsibility",
+     "fullLabel": "It remains primarily a facilities responsibility",
+     "sourceLabel": "It remains primarily a facilities responsibility"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "It has become more closely aligned with cybersecurity initiatives",
+     "fullLabel": "It has become more closely aligned with cybersecurity initiatives",
+     "sourceLabel": "It has become more closely aligned with cybersecurity initiatives"
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "It has become more closely aligned with enterprise IT initiatives",
+     "fullLabel": "It has become more closely aligned with enterprise IT initiatives",
+     "sourceLabel": "It has become more closely aligned with enterprise IT initiatives"
+    },
+    {
+     "key": "6",
+     "code": 6,
+     "label": "It has become more closely aligned with operational technology initiatives",
+     "fullLabel": "It has become more closely aligned with operational technology initiatives",
+     "sourceLabel": "It has become more closely aligned with operational technology initiatives"
+    },
+    {
+     "key": "7",
+     "code": 7,
+     "label": "It has become part of broader digital transformation initiatives",
+     "fullLabel": "It has become part of broader digital transformation initiatives",
+     "sourceLabel": "It has become part of broader digital transformation initiatives"
+    },
+    {
+     "key": "8",
+     "code": 8,
+     "label": "It has become an enterprise-wide strategic capability",
+     "fullLabel": "It has become an enterprise-wide strategic capability",
+     "sourceLabel": "It has become an enterprise-wide strategic capability"
+    }
+   ],
+   "text": "Comparing three years ago to now, how has the role of physical security changed within your organization?",
+   "shortTitle": "How the role of physical security has changed",
+   "section": "Role and management challenges"
+  },
+  {
+   "id": "q6",
+   "type": "grid",
+   "sourceTitle": "Q6_How challenging are the following activities when managing physical security across your organization",
+   "items": [
+    {
+     "key": "q6_1",
+     "var": "q6_1",
+     "label": "Device inventory, onboarding, and configuration",
+     "fullLabel": "Device inventory, onboarding, and configuration",
+     "sourceLabel": "Device inventory, onboarding, and configuration",
+     "sourceVarLabel": "Q6_How challenging are the following activities when managing physical security across your organization - Device inventory, onboarding, and configuration"
+    },
+    {
+     "key": "q6_2",
+     "var": "q6_2",
+     "label": "Enterprise systems integration, and scalability",
+     "fullLabel": "Enterprise systems integration, and scalability",
+     "sourceLabel": "Enterprise systems integration, and scalability",
+     "sourceVarLabel": "Q6_How challenging are the following activities when managing physical security across your organization - Enterprise systems integration, and scalability"
+    },
+    {
+     "key": "q6_3",
+     "var": "q6_3",
+     "label": "Device health, software and firmware management",
+     "fullLabel": "Device health, software and firmware management",
+     "sourceLabel": "Device health, software and firmware management",
+     "sourceVarLabel": "Q6_How challenging are the following activities when managing physical security across your organization - Device health, software and firmware management"
+    },
+    {
+     "key": "q6_4",
+     "var": "q6_4",
+     "label": "Cybersecurity, vulnerability and access management",
+     "fullLabel": "Cybersecurity, vulnerability and access management",
+     "sourceLabel": "Cybersecurity, vulnerability and access management",
+     "sourceVarLabel": "Q6_How challenging are the following activities when managing physical security across your organization - Cybersecurity, vulnerability and access management"
+    },
+    {
+     "key": "q6_5",
+     "var": "q6_5",
+     "label": "Compliance, audit and data governance",
+     "fullLabel": "Compliance, audit and data governance",
+     "sourceLabel": "Compliance, audit and data governance",
+     "sourceVarLabel": "Q6_How challenging are the following activities when managing physical security across your organization - Compliance, audit and data governance"
+    },
+    {
+     "key": "q6_6",
+     "var": "q6_6",
+     "label": "Multi-vendor and platform management",
+     "fullLabel": "Multi-vendor and platform management",
+     "sourceLabel": "Multi-vendor and platform management",
+     "sourceVarLabel": "Q6_How challenging are the following activities when managing physical security across your organization - Multi-vendor and platform management"
+    },
+    {
+     "key": "q6_7",
+     "var": "q6_7",
+     "label": "Device lifecycle and end of support management",
+     "fullLabel": "Device lifecycle and end of support management",
+     "sourceLabel": "Device lifecycle and end of support management",
+     "sourceVarLabel": "Q6_How challenging are the following activities when managing physical security across your organization - Device lifecycle and end of support management"
+    },
+    {
+     "key": "q6_8",
+     "var": "q6_8",
+     "label": "AI governance and oversight",
+     "fullLabel": "AI governance and oversight",
+     "sourceLabel": "AI governance and oversight",
+     "sourceVarLabel": "Q6_How challenging are the following activities when managing physical security across your organization - AI governance and oversight"
+    }
+   ],
+   "scale": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "Not at all challenging",
+     "fullLabel": "Not at all challenging",
+     "sourceLabel": "Not at all challenging"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Slightly challenging",
+     "fullLabel": "Slightly challenging",
+     "sourceLabel": "Slightly challenging"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "Moderately challenging",
+     "fullLabel": "Moderately challenging",
+     "sourceLabel": "Moderately challenging"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "Very Challenging",
+     "fullLabel": "Very Challenging",
+     "sourceLabel": "Very Challenging"
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "Extremely Challenging",
+     "fullLabel": "Extremely Challenging",
+     "sourceLabel": "Extremely Challenging"
+    },
+    {
+     "key": "98",
+     "code": 98,
+     "label": "Don’t know/does not apply",
+     "fullLabel": "Don’t know/does not apply",
+     "sourceLabel": "Don’t know/does not apply",
+     "dk": true
+    }
+   ],
+   "t2b": [
+    4,
+    5
+   ],
+   "t2bLabel": "Very or extremely challenging",
+   "text": "How challenging are the following activities when managing physical security across your organization",
+   "shortTitle": "Management challenges by activity",
+   "section": "Role and management challenges"
+  },
+  {
+   "id": "q7",
+   "type": "multi",
+   "sourceTitle": "Q7_What factors contribute the most to the management challenges your organization experiences?",
+   "options": [
+    {
+     "key": "q7_1",
+     "var": "q7_1",
+     "code": 1,
+     "label": "Unclear ownership, accountability, or division of responsibilities",
+     "fullLabel": "Unclear ownership, accountability, or division of responsibilities",
+     "sourceLabel": "Unclear ownership, accountability, or division of responsibilities",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Unclear ownership, accountability, or division of responsibilities"
+    },
+    {
+     "key": "q7_2",
+     "var": "q7_2",
+     "code": 1,
+     "label": "Misaligned priorities, processes, or policies across functions",
+     "fullLabel": "Misaligned priorities, processes, or policies across functions",
+     "sourceLabel": "Misaligned priorities, processes, or policies across functions",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Misaligned priorities, processes, or policies across functions"
+    },
+    {
+     "key": "q7_3",
+     "var": "q7_3",
+     "code": 1,
+     "label": "Insufficient budget or executive support",
+     "fullLabel": "Insufficient budget or executive support",
+     "sourceLabel": "Insufficient budget or executive support",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Insufficient budget or executive support"
+    },
+    {
+     "key": "q7_4",
+     "var": "q7_4",
+     "code": 1,
+     "label": "Inconsistent standards or governance across sites or regions",
+     "fullLabel": "Inconsistent standards or governance across sites or regions",
+     "sourceLabel": "Inconsistent standards or governance across sites or regions",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Inconsistent standards or governance across sites or regions"
+    },
+    {
+     "key": "q7_5",
+     "var": "q7_5",
+     "code": 1,
+     "label": "Internal skills or capacity gaps",
+     "fullLabel": "Internal skills or capacity gaps",
+     "sourceLabel": "Internal skills or capacity gaps",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Internal skills or capacity gaps"
+    },
+    {
+     "key": "q7_6",
+     "var": "q7_6",
+     "code": 1,
+     "label": "Dependence on external partners or unclear partner responsibilities",
+     "fullLabel": "Dependence on external partners or unclear partner responsibilities",
+     "sourceLabel": "Dependence on external partners or unclear partner responsibilities",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Dependence on external partners or unclear partner responsibilities"
+    },
+    {
+     "key": "q7_7",
+     "var": "q7_7",
+     "code": 1,
+     "label": "Legacy infrastructure or technical debt",
+     "fullLabel": "Legacy infrastructure or technical debt",
+     "sourceLabel": "Legacy infrastructure or technical debt",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Legacy infrastructure or technical debt"
+    },
+    {
+     "key": "q7_8",
+     "var": "q7_8",
+     "code": 1,
+     "label": "Incomplete asset, device, or software visibility",
+     "fullLabel": "Incomplete asset, device, or software visibility",
+     "sourceLabel": "Incomplete asset, device, or software visibility",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Incomplete asset, device, or software visibility"
+    },
+    {
+     "key": "q7_9",
+     "var": "q7_9",
+     "code": 1,
+     "label": "Multi-vendor complexity or limited interoperability",
+     "fullLabel": "Multi-vendor complexity or limited interoperability",
+     "sourceLabel": "Multi-vendor complexity or limited interoperability",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Multi-vendor complexity or limited interoperability"
+    },
+    {
+     "key": "q7_10",
+     "var": "q7_10",
+     "code": 1,
+     "label": "Too many manual processes or limited remote-management capabilities",
+     "fullLabel": "Too many manual processes or limited remote-management capabilities",
+     "sourceLabel": "Too many manual processes or limited remote-management capabilities",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Too many manual processes or limited remote-management capabilities"
+    },
+    {
+     "key": "q7_11",
+     "var": "q7_11",
+     "code": 1,
+     "label": "Cybersecurity, privacy, or regulatory requirements",
+     "fullLabel": "Cybersecurity, privacy, or regulatory requirements",
+     "sourceLabel": "Cybersecurity, privacy, or regulatory requirements",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Cybersecurity, privacy, or regulatory requirements"
+    },
+    {
+     "key": "q7_12",
+     "var": "q7_12",
+     "code": 1,
+     "label": "Scale and complexity across sites, regions, or growing device estates",
+     "fullLabel": "Scale and complexity across sites, regions, or growing device estates",
+     "sourceLabel": "Scale and complexity across sites, regions, or growing device estates",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Scale and complexity across sites, regions, or growing device estates"
+    },
+    {
+     "key": "q7_98",
+     "var": "q7_98",
+     "code": 1,
+     "label": "Don’t know/Not applicable",
+     "fullLabel": "Don’t know/Not applicable",
+     "sourceLabel": "Don’t know/Not applicable",
+     "sourceVarLabel": "Q7_What factors contribute the most to the management challenges your organization experiences? - Don’t know/Not applicable",
+     "dk": true
+    }
+   ],
+   "text": "What factors contribute the most to the management challenges your organization experiences?",
+   "shortTitle": "Factors behind management challenges",
+   "section": "Role and management challenges"
+  },
+  {
+   "id": "q8",
+   "type": "multi",
+   "sourceTitle": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security?",
+   "options": [
+    {
+     "key": "q8_1",
+     "var": "q8_1",
+     "code": 1,
+     "label": "Reduced operational resilience",
+     "fullLabel": "Reduced operational resilience (e.g., security operations..)",
+     "sourceLabel": "Reduced operational resilience (e.g., security operations..)",
+     "sourceVarLabel": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security? - Reduced operational resilience (e.g., security operations..)"
+    },
+    {
+     "key": "q8_2",
+     "var": "q8_2",
+     "code": 1,
+     "label": "Slow response to, or missed, security incidents",
+     "fullLabel": "Slow response to, or missed, security incidents",
+     "sourceLabel": "Slow response to, or missed, security incidents",
+     "sourceVarLabel": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security? - Slow response to, or missed, security incidents"
+    },
+    {
+     "key": "q8_3",
+     "var": "q8_3",
+     "code": 1,
+     "label": "Higher support or management costs",
+     "fullLabel": "Higher support or management costs",
+     "sourceLabel": "Higher support or management costs",
+     "sourceVarLabel": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security? - Higher support or management costs"
+    },
+    {
+     "key": "q8_4",
+     "var": "q8_4",
+     "code": 1,
+     "label": "Slower deployment of new technologies or capabilities",
+     "fullLabel": "Slower deployment of new technologies or capabilities",
+     "sourceLabel": "Slower deployment of new technologies or capabilities",
+     "sourceVarLabel": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security? - Slower deployment of new technologies or capabilities"
+    },
+    {
+     "key": "q8_5",
+     "var": "q8_5",
+     "code": 1,
+     "label": "Difficulty scaling and maintaining consistency across sites or regions",
+     "fullLabel": "Difficulty scaling and maintaining consistency across sites or regions",
+     "sourceLabel": "Difficulty scaling and maintaining consistency across sites or regions",
+     "sourceVarLabel": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security? - Difficulty scaling and maintaining consistency across sites or regions"
+    },
+    {
+     "key": "q8_6",
+     "var": "q8_6",
+     "code": 1,
+     "label": "Increased compliance, audit or regulatory risk",
+     "fullLabel": "Increased compliance, audit or regulatory risk",
+     "sourceLabel": "Increased compliance, audit or regulatory risk",
+     "sourceVarLabel": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security? - Increased compliance, audit or regulatory risk"
+    },
+    {
+     "key": "q8_7",
+     "var": "q8_7",
+     "code": 1,
+     "label": "Operational inefficiency or duplicated effort across functions",
+     "fullLabel": "Operational inefficiency or duplicated effort across functions",
+     "sourceLabel": "Operational inefficiency or duplicated effort across functions",
+     "sourceVarLabel": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security? - Operational inefficiency or duplicated effort across functions"
+    },
+    {
+     "key": "q8_8",
+     "var": "q8_8",
+     "code": 1,
+     "label": "Delayed maintenance, updates or replacement of physical security assets",
+     "fullLabel": "Delayed maintenance, updates or replacement of physical security assets",
+     "sourceLabel": "Delayed maintenance, updates or replacement of physical security assets",
+     "sourceVarLabel": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security? - Delayed maintenance, updates or replacement of physical security assets"
+    },
+    {
+     "key": "q8_9",
+     "var": "q8_9",
+     "code": 1,
+     "label": "Delayed innovation or missed opportunities to create additional value",
+     "fullLabel": "Delayed innovation or missed opportunities to create additional value",
+     "sourceLabel": "Delayed innovation or missed opportunities to create additional value",
+     "sourceVarLabel": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security? - Delayed innovation or missed opportunities to create additional value"
+    },
+    {
+     "key": "q8_98",
+     "var": "q8_98",
+     "code": 1,
+     "label": "Don’t know / Not applicable",
+     "fullLabel": "Don’t know / Not applicable",
+     "sourceLabel": "Don’t know / Not applicable",
+     "sourceVarLabel": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security? - Don’t know / Not applicable",
+     "dk": true
+    }
+   ],
+   "text": "Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security?",
+   "shortTitle": "Outcomes of management challenges",
+   "section": "Role and management challenges"
+  },
+  {
+   "id": "q9",
+   "type": "single",
+   "var": "q9",
+   "sourceTitle": "Q9_Which of the following best describes your organization’s current approach to managing physical security?",
+   "options": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "Individual sites or teams manage systems independently",
+     "fullLabel": "Individual sites or teams manage systems independently",
+     "sourceLabel": "Individual sites or teams manage systems independently"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Multiple deployments exist but there is no common strategy or standard in place",
+     "fullLabel": "Multiple deployments exist but there is no common strategy or standard in place",
+     "sourceLabel": "Multiple deployments exist but there is no common strategy or standard in place"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "A common strategy or set of standards are in place but are not consistently enforced",
+     "fullLabel": "A common strategy or set of standards are in place but are not consistently enforced",
+     "sourceLabel": "A common strategy or set of standards are in place but are not consistently enforced"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "An enterprise strategy and documented governance model are in place",
+     "fullLabel": "An enterprise strategy and documented governance model are in place",
+     "sourceLabel": "An enterprise strategy and documented governance model are in place"
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "Physical security controls are actively monitored through regular inspections, audits and incident reporting",
+     "fullLabel": "Physical security controls are actively monitored through regular inspections, audits and incident reporting",
+     "sourceLabel": "Physical security controls are actively monitored through regular inspections, audits and incident reporting"
+    },
+    {
+     "key": "6",
+     "code": 6,
+     "label": "Physical security monitoring and risk management are integrated into the organization's overall risk management",
+     "fullLabel": "Physical security monitoring and risk management are integrated into the organization’s overall risk management and..",
+     "sourceLabel": "Physical security monitoring and risk management are integrated into the organization’s overall risk management and.."
+    },
+    {
+     "key": "7",
+     "code": 7,
+     "label": "Physical security is proactively managed and continuously improved",
+     "fullLabel": "Physical security is proactively managed and continuously improved",
+     "sourceLabel": "Physical security is proactively managed and continuously improved"
+    },
+    {
+     "key": "98",
+     "code": 98,
+     "label": "Don’t know",
+     "fullLabel": "Don’t know",
+     "sourceLabel": "Don’t know",
+     "dk": true,
+     "empty": true
+    }
+   ],
+   "text": "Which of the following best describes your organization’s current approach to managing physical security?",
+   "shortTitle": "Approach to managing physical security",
+   "section": "Governance and collaboration"
+  },
+  {
+   "id": "q10",
+   "type": "grid",
+   "sourceTitle": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems?",
+   "items": [
+    {
+     "key": "q10_1",
+     "var": "q10_1",
+     "label": "Business and security requirements",
+     "fullLabel": "Business and security requirements (e.g., defining objectives,..)",
+     "sourceLabel": "Business and security requirements (e.g., defining objectives,..)",
+     "sourceVarLabel": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Business and security requirements (e.g., defining objectives,..)"
+    },
+    {
+     "key": "q10_2",
+     "var": "q10_2",
+     "label": "Technology, network and cloud architecture",
+     "fullLabel": "Technology, network and cloud architecture (e.g., determining how..)",
+     "sourceLabel": "Technology, network and cloud architecture (e.g., determining how..)",
+     "sourceVarLabel": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Technology, network and cloud architecture (e.g., determining how..)"
+    },
+    {
+     "key": "q10_3",
+     "var": "q10_3",
+     "label": "Product selection, procurement and investment approval",
+     "fullLabel": "Product selection, procurement and investment approval",
+     "sourceLabel": "Product selection, procurement and investment approval",
+     "sourceVarLabel": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Product selection, procurement and investment approval"
+    },
+    {
+     "key": "q10_4",
+     "var": "q10_4",
+     "label": "Device onboarding, configuration and inventory",
+     "fullLabel": "Device onboarding, configuration and inventory",
+     "sourceLabel": "Device onboarding, configuration and inventory",
+     "sourceVarLabel": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Device onboarding, configuration and inventory"
+    },
+    {
+     "key": "q10_5",
+     "var": "q10_5",
+     "label": "Software and firmware management",
+     "fullLabel": "Software and firmware management",
+     "sourceLabel": "Software and firmware management",
+     "sourceVarLabel": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Software and firmware management"
+    },
+    {
+     "key": "q10_6",
+     "var": "q10_6",
+     "label": "Operational monitoring and incident escalation",
+     "fullLabel": "Operational monitoring and incident escalation",
+     "sourceLabel": "Operational monitoring and incident escalation",
+     "sourceVarLabel": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Operational monitoring and incident escalation"
+    },
+    {
+     "key": "q10_7",
+     "var": "q10_7",
+     "label": "Data governance, compliance and audit",
+     "fullLabel": "Data governance, compliance and audit",
+     "sourceLabel": "Data governance, compliance and audit",
+     "sourceVarLabel": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Data governance, compliance and audit"
+    },
+    {
+     "key": "q10_8",
+     "var": "q10_8",
+     "label": "Lifecycle, end-of-support and decommissioning",
+     "fullLabel": "Lifecycle, end-of-support and decommissioning",
+     "sourceLabel": "Lifecycle, end-of-support and decommissioning",
+     "sourceVarLabel": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Lifecycle, end-of-support and decommissioning"
+    },
+    {
+     "key": "q10_9",
+     "var": "q10_9",
+     "label": "AI governance and oversight",
+     "fullLabel": "AI governance and oversight (e.g., establishing policies,..)",
+     "sourceLabel": "AI governance and oversight (e.g., establishing policies,..)",
+     "sourceVarLabel": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - AI governance and oversight (e.g., establishing policies,..)"
+    }
+   ],
+   "scale": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "Independently",
+     "fullLabel": "Independently",
+     "sourceLabel": "Independently"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "As needed",
+     "fullLabel": "As needed",
+     "sourceLabel": "As needed"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "Through defined processes",
+     "fullLabel": "Through defined processes",
+     "sourceLabel": "Through defined processes"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "Shared governance in selected areas",
+     "fullLabel": "Shared governance in selected areas",
+     "sourceLabel": "Shared governance in selected areas"
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "Integrated collaboration and governance",
+     "fullLabel": "Integrated collaboration and governance",
+     "sourceLabel": "Integrated collaboration and governance"
+    },
+    {
+     "key": "98",
+     "code": 98,
+     "label": "Don’t know/does not apply",
+     "fullLabel": "Don’t know/does not apply",
+     "sourceLabel": "Don’t know/does not apply",
+     "dk": true
+    }
+   ],
+   "t2b": [
+    4,
+    5
+   ],
+   "t2bLabel": "Shared or integrated governance",
+   "text": "How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems?",
+   "shortTitle": "Cross-functional collaboration by area",
+   "section": "Governance and collaboration"
+  },
+  {
+   "id": "q11",
+   "type": "grid",
+   "sourceTitle": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security?",
+   "items": [
+    {
+     "key": "q11_1",
+     "var": "q11_1",
+     "label": "Business and security requirements",
+     "fullLabel": "Business and security requirements (e.g., defining objectives,..)",
+     "sourceLabel": "Business and security requirements (e.g., defining objectives,..)",
+     "sourceVarLabel": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Business and security requirements (e.g., defining objectives,..)"
+    },
+    {
+     "key": "q11_2",
+     "var": "q11_2",
+     "label": "Technology, network and cloud architecture",
+     "fullLabel": "Technology, network and cloud architecture (e.g., determining how..)",
+     "sourceLabel": "Technology, network and cloud architecture (e.g., determining how..)",
+     "sourceVarLabel": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Technology, network and cloud architecture (e.g., determining how..)"
+    },
+    {
+     "key": "q11_3",
+     "var": "q11_3",
+     "label": "Product selection, procurement and investment approval",
+     "fullLabel": "Product selection, procurement and investment approval",
+     "sourceLabel": "Product selection, procurement and investment approval",
+     "sourceVarLabel": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Product selection, procurement and investment approval"
+    },
+    {
+     "key": "q11_4",
+     "var": "q11_4",
+     "label": "Device onboarding, configuration and inventory",
+     "fullLabel": "Device onboarding, configuration and inventory",
+     "sourceLabel": "Device onboarding, configuration and inventory",
+     "sourceVarLabel": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Device onboarding, configuration and inventory"
+    },
+    {
+     "key": "q11_5",
+     "var": "q11_5",
+     "label": "Software and firmware management",
+     "fullLabel": "Software and firmware management",
+     "sourceLabel": "Software and firmware management",
+     "sourceVarLabel": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Software and firmware management"
+    },
+    {
+     "key": "q11_6",
+     "var": "q11_6",
+     "label": "Operational monitoring and incident escalation",
+     "fullLabel": "Operational monitoring and incident escalation",
+     "sourceLabel": "Operational monitoring and incident escalation",
+     "sourceVarLabel": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Operational monitoring and incident escalation"
+    },
+    {
+     "key": "q11_7",
+     "var": "q11_7",
+     "label": "Data governance, compliance and audit",
+     "fullLabel": "Data governance, compliance and audit",
+     "sourceLabel": "Data governance, compliance and audit",
+     "sourceVarLabel": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Data governance, compliance and audit"
+    },
+    {
+     "key": "q11_8",
+     "var": "q11_8",
+     "label": "Lifecycle, end-of-support and decommissioning",
+     "fullLabel": "Lifecycle, end-of-support and decommissioning",
+     "sourceLabel": "Lifecycle, end-of-support and decommissioning",
+     "sourceVarLabel": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Lifecycle, end-of-support and decommissioning"
+    },
+    {
+     "key": "q11_9",
+     "var": "q11_9",
+     "label": "AI governance and oversight",
+     "fullLabel": "AI governance and oversight (e.g., establishing policies,..)",
+     "sourceLabel": "AI governance and oversight (e.g., establishing policies,..)",
+     "sourceVarLabel": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - AI governance and oversight (e.g., establishing policies,..)"
+    }
+   ],
+   "scale": [
+    {
+     "key": "1",
+     "code": 1,
+     "label": "Information Technology",
+     "fullLabel": "Information Technology (IT)",
+     "sourceLabel": "Information Technology (IT)"
+    },
+    {
+     "key": "2",
+     "code": 2,
+     "label": "Cybersecurity",
+     "fullLabel": "Cybersecurity",
+     "sourceLabel": "Cybersecurity"
+    },
+    {
+     "key": "3",
+     "code": 3,
+     "label": "Physical Security",
+     "fullLabel": "Physical Security",
+     "sourceLabel": "Physical Security"
+    },
+    {
+     "key": "4",
+     "code": 4,
+     "label": "Facilities",
+     "fullLabel": "Facilities",
+     "sourceLabel": "Facilities"
+    },
+    {
+     "key": "5",
+     "code": 5,
+     "label": "Operations",
+     "fullLabel": "Operations",
+     "sourceLabel": "Operations"
+    },
+    {
+     "key": "6",
+     "code": 6,
+     "label": "Shared Responsibility",
+     "fullLabel": "Shared Responsibility",
+     "sourceLabel": "Shared Responsibility"
+    },
+    {
+     "key": "98",
+     "code": 98,
+     "label": "Don’t know/does not apply",
+     "fullLabel": "Don’t know/does not apply",
+     "sourceLabel": "Don’t know/does not apply",
+     "dk": true
+    }
+   ],
+   "text": "Which function or department holds primary responsibility for each of the following areas of physical security?",
+   "shortTitle": "Primary ownership by area",
+   "section": "Governance and collaboration"
+  },
+  {
+   "id": "q12",
+   "type": "multi",
+   "sourceTitle": "Q12_Which factors create greatest friction between functions or departments involved in physical security?",
+   "options": [
+    {
+     "key": "q12_1",
+     "var": "q12_1",
+     "code": 1,
+     "label": "Unclear decision rights, ownership or responsibility",
+     "fullLabel": "Unclear decision rights, ownership or responsibility",
+     "sourceLabel": "Unclear decision rights, ownership or responsibility",
+     "sourceVarLabel": "Q12_Which factors create greatest friction between functions or departments involved in physical security? - Unclear decision rights, ownership or responsibility"
+    },
+    {
+     "key": "q12_2",
+     "var": "q12_2",
+     "code": 1,
+     "label": "Different priorities or objectives across functions",
+     "fullLabel": "Different priorities or objectives across functions",
+     "sourceLabel": "Different priorities or objectives across functions",
+     "sourceVarLabel": "Q12_Which factors create greatest friction between functions or departments involved in physical security? - Different priorities or objectives across functions"
+    },
+    {
+     "key": "q12_3",
+     "var": "q12_3",
+     "code": 1,
+     "label": "Separate budgets or funding responsibilities",
+     "fullLabel": "Separate budgets or funding responsibilities",
+     "sourceLabel": "Separate budgets or funding responsibilities",
+     "sourceVarLabel": "Q12_Which factors create greatest friction between functions or departments involved in physical security? - Separate budgets or funding responsibilities"
+    },
+    {
+     "key": "q12_4",
+     "var": "q12_4",
+     "code": 1,
+     "label": "Different risk tolerances or security requirements",
+     "fullLabel": "Different risk tolerances or security requirements",
+     "sourceLabel": "Different risk tolerances or security requirements",
+     "sourceVarLabel": "Q12_Which factors create greatest friction between functions or departments involved in physical security? - Different risk tolerances or security requirements"
+    },
+    {
+     "key": "q12_5",
+     "var": "q12_5",
+     "code": 1,
+     "label": "Inconsistent processes, policies or standards",
+     "fullLabel": "Inconsistent processes, policies or standards",
+     "sourceLabel": "Inconsistent processes, policies or standards",
+     "sourceVarLabel": "Q12_Which factors create greatest friction between functions or departments involved in physical security? - Inconsistent processes, policies or standards"
+    },
+    {
+     "key": "q12_6",
+     "var": "q12_6",
+     "code": 1,
+     "label": "Lack of shared governance and coordination",
+     "fullLabel": "Lack of shared governance and coordination",
+     "sourceLabel": "Lack of shared governance and coordination",
+     "sourceVarLabel": "Q12_Which factors create greatest friction between functions or departments involved in physical security? - Lack of shared governance and coordination"
+    },
+    {
+     "key": "q12_7",
+     "var": "q12_7",
+     "code": 1,
+     "label": "Different terminology, expertise or ways of working",
+     "fullLabel": "Different terminology, expertise or ways of working",
+     "sourceLabel": "Different terminology, expertise or ways of working",
+     "sourceVarLabel": "Q12_Which factors create greatest friction between functions or departments involved in physical security? - Different terminology, expertise or ways of working"
+    },
+    {
+     "key": "q12_98",
+     "var": "q12_98",
+     "code": 1,
+     "label": "Don’t know",
+     "fullLabel": "Don’t know",
+     "sourceLabel": "Don’t know",
+     "sourceVarLabel": "Q12_Which factors create greatest friction between functions or departments involved in physical security? - Don’t know",
+     "dk": true
+    }
+   ],
+   "text": "Which factors create greatest friction between functions or departments involved in physical security?",
+   "shortTitle": "Sources of friction between functions",
+   "section": "Governance and collaboration"
+  },
+  {
+   "id": "q13",
+   "type": "multi",
+   "sourceTitle": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..?",
+   "options": [
+    {
+     "key": "q13_1",
+     "var": "q13_1",
+     "code": 1,
+     "label": "Stronger cybersecurity and vulnerability management",
+     "fullLabel": "Stronger cybersecurity and vulnerability management",
+     "sourceLabel": "Stronger cybersecurity and vulnerability management",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - Stronger cybersecurity and vulnerability management"
+    },
+    {
+     "key": "q13_2",
+     "var": "q13_2",
+     "code": 1,
+     "label": "Improved operational resilience",
+     "fullLabel": "Improved operational resilience",
+     "sourceLabel": "Improved operational resilience",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - Improved operational resilience"
+    },
+    {
+     "key": "q13_3",
+     "var": "q13_3",
+     "code": 1,
+     "label": "Clearer ownership, accountability and governance",
+     "fullLabel": "Clearer ownership, accountability and governance",
+     "sourceLabel": "Clearer ownership, accountability and governance",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - Clearer ownership, accountability and governance"
+    },
+    {
+     "key": "q13_4",
+     "var": "q13_4",
+     "code": 1,
+     "label": "Better device and software visibility and management",
+     "fullLabel": "Better device and software visibility and management",
+     "sourceLabel": "Better device and software visibility and management",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - Better device and software visibility and management"
+    },
+    {
+     "key": "q13_5",
+     "var": "q13_5",
+     "code": 1,
+     "label": "More effective lifecycle and replacement planning",
+     "fullLabel": "More effective lifecycle and replacement planning",
+     "sourceLabel": "More effective lifecycle and replacement planning",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - More effective lifecycle and replacement planning"
+    },
+    {
+     "key": "q13_6",
+     "var": "q13_6",
+     "code": 1,
+     "label": "Faster technology deployment and scalability across sites",
+     "fullLabel": "Faster technology deployment and scalability across sites",
+     "sourceLabel": "Faster technology deployment and scalability across sites",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - Faster technology deployment and scalability across sites"
+    },
+    {
+     "key": "q13_7",
+     "var": "q13_7",
+     "code": 1,
+     "label": "Better integration with enterprise systems",
+     "fullLabel": "Better integration with enterprise systems",
+     "sourceLabel": "Better integration with enterprise systems",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - Better integration with enterprise systems"
+    },
+    {
+     "key": "q13_8",
+     "var": "q13_8",
+     "code": 1,
+     "label": "Improved regulatory or audit readiness",
+     "fullLabel": "Improved regulatory or audit readiness",
+     "sourceLabel": "Improved regulatory or audit readiness",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - Improved regulatory or audit readiness"
+    },
+    {
+     "key": "q13_9",
+     "var": "q13_9",
+     "code": 1,
+     "label": "Lower support or management costs",
+     "fullLabel": "Lower support or management costs",
+     "sourceLabel": "Lower support or management costs",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - Lower support or management costs"
+    },
+    {
+     "key": "q13_10",
+     "var": "q13_10",
+     "code": 1,
+     "label": "More operational or business value from data",
+     "fullLabel": "More operational or business value from data",
+     "sourceLabel": "More operational or business value from data",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - More operational or business value from data"
+    },
+    {
+     "key": "q13_11",
+     "var": "q13_11",
+     "code": 1,
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - Other (please specify):",
+     "empty": true
+    },
+    {
+     "key": "q13_98",
+     "var": "q13_98",
+     "code": 1,
+     "label": "Don’t know",
+     "fullLabel": "Don’t know",
+     "sourceLabel": "Don’t know",
+     "sourceVarLabel": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..? - Don’t know",
+     "dk": true
+    }
+   ],
+   "text": "Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..?",
+   "shortTitle": "Benefits of stronger collaboration",
+   "section": "Governance and collaboration"
+  },
+  {
+   "id": "q14",
+   "type": "multi",
+   "sourceTitle": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it?",
+   "options": [
+    {
+     "key": "q14_1",
+     "var": "q14_1",
+     "code": 1,
+     "label": "Establishing clearer cross-functional governance and accountability",
+     "fullLabel": "Establishing clearer cross-functional governance and accountability (e.g., decision rights, ownership,..)",
+     "sourceLabel": "Establishing clearer cross-functional governance and accountability (e.g., decision rights, ownership,..)",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Establishing clearer cross-functional governance and accountability (e.g., decision rights,..)"
+    },
+    {
+     "key": "q14_2",
+     "var": "q14_2",
+     "code": 1,
+     "label": "Improving collaboration and communication between functions",
+     "fullLabel": "Improving collaboration and communication between functions",
+     "sourceLabel": "Improving collaboration and communication between functions",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Improving collaboration and communication between functions"
+    },
+    {
+     "key": "q14_3",
+     "var": "q14_3",
+     "code": 1,
+     "label": "Establishing common enterprise standards and management practices",
+     "fullLabel": "Establishing common enterprise standards and management practices",
+     "sourceLabel": "Establishing common enterprise standards and management practices",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Establishing common enterprise standards and management practices"
+    },
+    {
+     "key": "q14_4",
+     "var": "q14_4",
+     "code": 1,
+     "label": "Improving centralized asset visibility and device management",
+     "fullLabel": "Improving centralized asset visibility and device management (e.g., device and software inventory,..)",
+     "sourceLabel": "Improving centralized asset visibility and device management (e.g., device and software inventory,..)",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Improving centralized asset visibility and device management (e.g., device and software..)"
+    },
+    {
+     "key": "q14_5",
+     "var": "q14_5",
+     "code": 1,
+     "label": "Integrating physical security with enterprise IT management tools and processes",
+     "fullLabel": "Integrating physical security with enterprise IT management tools and processes",
+     "sourceLabel": "Integrating physical security with enterprise IT management tools and processes",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Integrating physical security with enterprise IT management tools and processes"
+    },
+    {
+     "key": "q14_6",
+     "var": "q14_6",
+     "code": 1,
+     "label": "Strengthening cybersecurity and lifecycle-management",
+     "fullLabel": "Strengthening cybersecurity and lifecycle-management",
+     "sourceLabel": "Strengthening cybersecurity and lifecycle-management",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Strengthening cybersecurity and lifecycle-management"
+    },
+    {
+     "key": "q14_7",
+     "var": "q14_7",
+     "code": 1,
+     "label": "Modernizing legacy infrastructure and management architecture",
+     "fullLabel": "Modernizing legacy infrastructure and management architecture",
+     "sourceLabel": "Modernizing legacy infrastructure and management architecture",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Modernizing legacy infrastructure and management architecture"
+    },
+    {
+     "key": "q14_8",
+     "var": "q14_8",
+     "code": 1,
+     "label": "Expanding cloud, edge or hybrid-management capabilities",
+     "fullLabel": "Expanding cloud, edge or hybrid-management capabilities",
+     "sourceLabel": "Expanding cloud, edge or hybrid-management capabilities",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Expanding cloud, edge or hybrid-management capabilities"
+    },
+    {
+     "key": "q14_9",
+     "var": "q14_9",
+     "code": 1,
+     "label": "Strengthening data and AI governance",
+     "fullLabel": "Strengthening data and AI governance",
+     "sourceLabel": "Strengthening data and AI governance",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Strengthening data and AI governance"
+    },
+    {
+     "key": "q14_10",
+     "var": "q14_10",
+     "code": 1,
+     "label": "Building internal skills, resources and support needed to manage physical security as an enterprise infrastructure",
+     "fullLabel": "Building internal skills, resources and support needed to manage physical security as an enterprise infrastructure",
+     "sourceLabel": "Building internal skills, resources and support needed to manage physical security as an enterprise infrastructure",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Building internal skills, resources and support needed to manage physical security as an..)"
+    },
+    {
+     "key": "q14_11",
+     "var": "q14_11",
+     "code": 1,
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Other (please specify):",
+     "empty": true
+    },
+    {
+     "key": "q14_98",
+     "var": "q14_98",
+     "code": 1,
+     "label": "Don’t know",
+     "fullLabel": "Don’t know",
+     "sourceLabel": "Don’t know",
+     "sourceVarLabel": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it? - Don’t know",
+     "dk": true
+    }
+   ],
+   "text": "Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it?",
+   "shortTitle": "Actions being taken",
+   "section": "Actions and barriers"
+  },
+  {
+   "id": "q15",
+   "type": "ranked",
+   "sourceTitle": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security?",
+   "options": [
+    {
+     "key": "1",
+     "var": "q15_1",
+     "label": "Data residency or local-hosting requirements",
+     "fullLabel": "Data residency or local-hosting requirements",
+     "sourceLabel": "Data residency or local-hosting requirements",
+     "sourceVarLabel": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Data residency or local-hosting requirements"
+    },
+    {
+     "key": "2",
+     "var": "q15_2",
+     "label": "Internal policies restricting external cloud connectivity",
+     "fullLabel": "Internal policies restricting external cloud connectivity",
+     "sourceLabel": "Internal policies restricting external cloud connectivity",
+     "sourceVarLabel": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Internal policies restricting external cloud connectivity"
+    },
+    {
+     "key": "3",
+     "var": "q15_3",
+     "label": "Integration with existing systems",
+     "fullLabel": "Integration with existing systems",
+     "sourceLabel": "Integration with existing systems",
+     "sourceVarLabel": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Integration with existing systems"
+    },
+    {
+     "key": "4",
+     "var": "q15_4",
+     "label": "Subscription, migration or operating costs",
+     "fullLabel": "Subscription, migration or operating costs",
+     "sourceLabel": "Subscription, migration or operating costs",
+     "sourceVarLabel": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Subscription, migration or operating costs"
+    },
+    {
+     "key": "5",
+     "var": "q15_5",
+     "label": "Limited internal skills or resources",
+     "fullLabel": "Limited internal skills or resources",
+     "sourceLabel": "Limited internal skills or resources",
+     "sourceVarLabel": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Limited internal skills or resources"
+    },
+    {
+     "key": "6",
+     "var": "q15_6",
+     "label": "Limited partner implementation or support capability",
+     "fullLabel": "Limited partner implementation or support capability",
+     "sourceLabel": "Limited partner implementation or support capability",
+     "sourceVarLabel": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Limited partner implementation or support capability"
+    },
+    {
+     "key": "7",
+     "var": "q15_7",
+     "label": "Cybersecurity or privacy concerns",
+     "fullLabel": "Cybersecurity or privacy concerns",
+     "sourceLabel": "Cybersecurity or privacy concerns",
+     "sourceVarLabel": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Cybersecurity or privacy concerns"
+    },
+    {
+     "key": "9",
+     "var": "q15_9",
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "sourceVarLabel": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Other (please specify):",
+     "empty": true
+    }
+   ],
+   "exclusive": [
+    {
+     "key": "x1_8",
+     "var": "q15x1_8",
+     "code": 1,
+     "label": "No significant barriers",
+     "fullLabel": "No significant barriers",
+     "sourceLabel": "No significant barriers",
+     "sourceVarLabel": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - No significant barriers",
+     "exclusive": true
+    },
+    {
+     "key": "x1_98",
+     "var": "q15x1_98",
+     "code": 1,
+     "label": "Don’t know",
+     "fullLabel": "Don’t know",
+     "sourceLabel": "Don’t know",
+     "sourceVarLabel": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Don’t know",
+     "exclusive": true,
+     "dk": true,
+     "empty": true
+    }
+   ],
+   "ranks": [
+    1,
+    2,
+    3
+   ],
+   "baseVar": "q15x1_8",
+   "text": "What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security?",
+   "shortTitle": "Barriers to cloud/hybrid management (half sample, n=318)",
+   "section": "Actions and barriers"
+  },
+  {
+   "id": "q16",
+   "type": "ranked",
+   "sourceTitle": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities?",
+   "options": [
+    {
+     "key": "1",
+     "var": "q16_1",
+     "label": "Data residency or local-hosting requirements",
+     "fullLabel": "Data residency or local-hosting requirements",
+     "sourceLabel": "Data residency or local-hosting requirements",
+     "sourceVarLabel": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Data residency or local-hosting requirements"
+    },
+    {
+     "key": "2",
+     "var": "q16_2",
+     "label": "Internal policies restricting external cloud connectivity",
+     "fullLabel": "Internal policies restricting external cloud connectivity",
+     "sourceLabel": "Internal policies restricting external cloud connectivity",
+     "sourceVarLabel": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Internal policies restricting external cloud connectivity"
+    },
+    {
+     "key": "3",
+     "var": "q16_3",
+     "label": "Integration with existing systems",
+     "fullLabel": "Integration with existing systems",
+     "sourceLabel": "Integration with existing systems",
+     "sourceVarLabel": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Integration with existing systems"
+    },
+    {
+     "key": "4",
+     "var": "q16_4",
+     "label": "Subscription, migration or operating costs",
+     "fullLabel": "Subscription, migration or operating costs",
+     "sourceLabel": "Subscription, migration or operating costs",
+     "sourceVarLabel": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Subscription, migration or operating costs"
+    },
+    {
+     "key": "5",
+     "var": "q16_5",
+     "label": "Limited internal skills or resources",
+     "fullLabel": "Limited internal skills or resources",
+     "sourceLabel": "Limited internal skills or resources",
+     "sourceVarLabel": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Limited internal skills or resources"
+    },
+    {
+     "key": "6",
+     "var": "q16_6",
+     "label": "Limited partner implementation or support capability",
+     "fullLabel": "Limited partner implementation or support capability",
+     "sourceLabel": "Limited partner implementation or support capability",
+     "sourceVarLabel": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Limited partner implementation or support capability"
+    },
+    {
+     "key": "7",
+     "var": "q16_7",
+     "label": "Cybersecurity or privacy concerns",
+     "fullLabel": "Cybersecurity or privacy concerns",
+     "sourceLabel": "Cybersecurity or privacy concerns",
+     "sourceVarLabel": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Cybersecurity or privacy concerns"
+    },
+    {
+     "key": "9",
+     "var": "q16_9",
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "sourceVarLabel": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Other (please specify):",
+     "empty": true
+    }
+   ],
+   "exclusive": [
+    {
+     "key": "x1_8",
+     "var": "q16x1_8",
+     "code": 1,
+     "label": "No significant barriers",
+     "fullLabel": "No significant barriers",
+     "sourceLabel": "No significant barriers",
+     "sourceVarLabel": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - No significant barriers",
+     "exclusive": true
+    },
+    {
+     "key": "x1_98",
+     "var": "q16x1_98",
+     "code": 1,
+     "label": "Don’t know",
+     "fullLabel": "Don’t know",
+     "sourceLabel": "Don’t know",
+     "sourceVarLabel": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Don’t know",
+     "exclusive": true,
+     "dk": true,
+     "empty": true
+    }
+   ],
+   "ranks": [
+    1,
+    2,
+    3
+   ],
+   "baseVar": "q16x1_8",
+   "text": "What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities?",
+   "shortTitle": "Barriers to cloud, edge or hybrid management (other half, n=297)",
+   "section": "Actions and barriers"
+  },
+  {
+   "id": "q15_16",
+   "type": "ranked_combined",
+   "sources": [
+    "q15",
+    "q16"
+   ],
+   "options": [
+    {
+     "key": "1",
+     "vars": [
+      "q15_1",
+      "q16_1"
+     ],
+     "label": "Data residency or local-hosting requirements",
+     "fullLabel": "Data residency or local-hosting requirements",
+     "sourceLabel": "Data residency or local-hosting requirements"
+    },
+    {
+     "key": "2",
+     "vars": [
+      "q15_2",
+      "q16_2"
+     ],
+     "label": "Internal policies restricting external cloud connectivity",
+     "fullLabel": "Internal policies restricting external cloud connectivity",
+     "sourceLabel": "Internal policies restricting external cloud connectivity"
+    },
+    {
+     "key": "3",
+     "vars": [
+      "q15_3",
+      "q16_3"
+     ],
+     "label": "Integration with existing systems",
+     "fullLabel": "Integration with existing systems",
+     "sourceLabel": "Integration with existing systems"
+    },
+    {
+     "key": "4",
+     "vars": [
+      "q15_4",
+      "q16_4"
+     ],
+     "label": "Subscription, migration or operating costs",
+     "fullLabel": "Subscription, migration or operating costs",
+     "sourceLabel": "Subscription, migration or operating costs"
+    },
+    {
+     "key": "5",
+     "vars": [
+      "q15_5",
+      "q16_5"
+     ],
+     "label": "Limited internal skills or resources",
+     "fullLabel": "Limited internal skills or resources",
+     "sourceLabel": "Limited internal skills or resources"
+    },
+    {
+     "key": "6",
+     "vars": [
+      "q15_6",
+      "q16_6"
+     ],
+     "label": "Limited partner implementation or support capability",
+     "fullLabel": "Limited partner implementation or support capability",
+     "sourceLabel": "Limited partner implementation or support capability"
+    },
+    {
+     "key": "7",
+     "vars": [
+      "q15_7",
+      "q16_7"
+     ],
+     "label": "Cybersecurity or privacy concerns",
+     "fullLabel": "Cybersecurity or privacy concerns",
+     "sourceLabel": "Cybersecurity or privacy concerns"
+    },
+    {
+     "key": "9",
+     "vars": [
+      "q15_9",
+      "q16_9"
+     ],
+     "label": "Other (please specify):",
+     "fullLabel": "Other (please specify):",
+     "sourceLabel": "Other (please specify):",
+     "empty": true
+    }
+   ],
+   "exclusive": [
+    {
+     "key": "x1_8",
+     "vars": [
+      "q15x1_8",
+      "q16x1_8"
+     ],
+     "label": "No significant barriers",
+     "fullLabel": "No significant barriers",
+     "sourceLabel": "No significant barriers",
+     "code": 1,
+     "exclusive": true
+    },
+    {
+     "key": "x1_98",
+     "vars": [
+      "q15x1_98",
+      "q16x1_98"
+     ],
+     "label": "Don’t know",
+     "fullLabel": "Don’t know",
+     "sourceLabel": "Don’t know",
+     "code": 1,
+     "exclusive": true,
+     "dk": true,
+     "empty": true
+    }
+   ],
+   "ranks": [
+    1,
+    2,
+    3
+   ],
+   "text": "Barriers that could slow or prevent expanding cloud or hybrid management of physical security (two near-identical wordings, each asked to half the sample; combined)",
+   "shortTitle": "Barriers to cloud/hybrid management (all respondents)",
+   "section": "Actions and barriers",
+   "derived": true,
+   "note": "The sample was split at random: 318 respondents saw the cloud/hybrid wording and 297 the cloud, edge or hybrid wording. The halves are similar on region, company size and seniority, but the first half has more Security leaders (172 vs 126), and all 9 entirely cloud-managed respondents saw the second wording. This view combines both halves, so it covers all 615 respondents."
+  }
+ ]
+}

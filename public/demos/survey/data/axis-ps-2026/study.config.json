@@ -1,0 +1,696 @@
+{
+ "slug": "axis-ps-2026",
+ "title": "IT Connected Physical Security Study",
+ "client": "Axis Communications",
+ "fieldwork": "December 2026",
+ "source_short": "IT Connected Physical Security Study, Dec 2026",
+ "who_we_asked": "IT and cyber security leaders (C-level, VP and Director) at organisations with 1,000+ employees, responsible for or influencing physical security strategy, governance or management.",
+ "raw": {
+  "sav": "*.sav",
+  "xlsx": "*.xlsx"
+ },
+ "ingest": {
+  "id_column": "respid",
+  "missing_codes": {
+   "dont_know": [
+    98
+   ]
+  },
+  "drop": [
+   "Comments",
+   "status",
+   "LOI_Mins",
+   "S8",
+   "FlagS8"
+  ],
+  "drop_empty_text_suffix": "_other",
+  "duplicates": [
+   {
+    "drop": "S8",
+    "same_as": "s2"
+   }
+  ],
+  "loi_column": "LOI_Mins",
+  "type_overrides": {},
+  "split_sample": {
+   "q15": {
+    "base_column": "q15x1_8"
+   },
+   "q16": {
+    "base_column": "q16x1_8"
+   }
+  }
+ },
+ "labels": {
+  "fixes": [
+   {
+    "find": "Consulted of Informed",
+    "replace": "Consulted or informed"
+   },
+   {
+    "find": "boarder",
+    "replace": "border"
+   }
+  ],
+  "strip_trailing_parenthetical": true,
+  "question_text": {
+   "hids1": "Region (derived from S1)",
+   "hids5": "Leader type (derived from S5)"
+  },
+  "option_overrides": {
+   "q9": {
+    "6": "Physical security monitoring and risk management are integrated into the organization's overall risk management"
+   },
+   "s4": {
+    "1": "C-level",
+    "2": "VP",
+    "3": "Director"
+   },
+   "s2": {
+    "4": "1,000-4,999",
+    "5": "5,000-19,999",
+    "6": "20,000-49,999",
+    "7": "50,000+"
+   }
+  },
+  "abbreviations": {
+   "s1": {
+    "15": "UK",
+    "16": "US",
+    "13": "S. Korea"
+   },
+   "s3": {
+    "2": "Cities & municipal",
+    "4": "Critical infra.",
+    "9": "Industrial & mfg.",
+    "11": "Technology & IT"
+   },
+   "s6": {
+    "1": "Final decision-maker",
+    "2": "Part of decision team",
+    "3": "Influencer",
+    "4": "Implementation"
+   },
+   "s7": {
+    "1": "Entirely on-prem",
+    "2": "Primarily on-prem",
+    "3": "Hybrid",
+    "4": "Primarily cloud",
+    "5": "Entirely cloud"
+   }
+  },
+  "notes": {
+   "q4": "The question stem says 'best describes', but it was answered as a grid: each management model is marked in place, planned, or don't know. Labelled as in the data."
+  }
+ },
+ "short_titles": {
+  "s1": "Country",
+  "hids1": "Region",
+  "s2": "Company size",
+  "s3": "Industry",
+  "s4": "Seniority",
+  "s5": "Department",
+  "hids5": "Leader type",
+  "s6": "Decision role",
+  "s7": "IT environment",
+  "q1": "Physical security solutions deployed",
+  "q2": "Purposes of physical security: use and plans",
+  "q3": "IT involvement by area",
+  "q4": "Management models in place or planned",
+  "q5": "How the role of physical security has changed",
+  "q6": "Management challenges by activity",
+  "q7": "Factors behind management challenges",
+  "q8": "Outcomes of management challenges",
+  "q9": "Approach to managing physical security",
+  "q10": "Cross-functional collaboration by area",
+  "q11": "Primary ownership by area",
+  "q12": "Sources of friction between functions",
+  "q13": "Benefits of stronger collaboration",
+  "q14": "Actions being taken",
+  "q15": "Barriers to cloud/hybrid management (half sample, n=318)",
+  "q16": "Barriers to cloud, edge or hybrid management (other half, n=297)",
+  "q15_16": "Barriers to cloud/hybrid management (all respondents)"
+ },
+ "sections": [
+  {
+   "name": "Respondent profile",
+   "questions": [
+    "s1",
+    "hids1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "hids5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "name": "Deployment and purpose",
+   "questions": [
+    "q1",
+    "q2",
+    "q3",
+    "q4"
+   ]
+  },
+  {
+   "name": "Role and management challenges",
+   "questions": [
+    "q5",
+    "q6",
+    "q7",
+    "q8"
+   ]
+  },
+  {
+   "name": "Governance and collaboration",
+   "questions": [
+    "q9",
+    "q10",
+    "q11",
+    "q12",
+    "q13"
+   ]
+  },
+  {
+   "name": "Actions and barriers",
+   "questions": [
+    "q14",
+    "q15",
+    "q16",
+    "q15_16"
+   ]
+  }
+ ],
+ "scales": {
+  "q3": {
+   "t2b": [
+    4,
+    5
+   ],
+   "t2b_label": "Shares or holds responsibility"
+  },
+  "q6": {
+   "t2b": [
+    4,
+    5
+   ],
+   "t2b_label": "Very or extremely challenging"
+  },
+  "q10": {
+   "t2b": [
+    4,
+    5
+   ],
+   "t2b_label": "Shared or integrated governance"
+  }
+ },
+ "derived_questions": [
+  {
+   "id": "q15_16",
+   "kind": "ranked_combined",
+   "sources": [
+    "q15",
+    "q16"
+   ],
+   "text": "Barriers that could slow or prevent expanding cloud or hybrid management of physical security (two near-identical wordings, each asked to half the sample; combined)",
+   "note": "The sample was split at random: 318 respondents saw the cloud/hybrid wording and 297 the cloud, edge or hybrid wording. The halves are similar on region, company size and seniority, but the first half has more Security leaders (172 vs 126), and all 9 entirely cloud-managed respondents saw the second wording. This view combines both halves, so it covers all 615 respondents."
+  }
+ ],
+ "slicers": [
+  {
+   "id": "country",
+   "label": "Country",
+   "var": "s1"
+  },
+  {
+   "id": "region",
+   "label": "Region",
+   "var": "hids1"
+  },
+  {
+   "id": "size",
+   "label": "Company size",
+   "var": "s2"
+  },
+  {
+   "id": "industry",
+   "label": "Industry",
+   "var": "s3"
+  },
+  {
+   "id": "seniority",
+   "label": "Seniority",
+   "var": "s4"
+  },
+  {
+   "id": "leader",
+   "label": "Leader type",
+   "var": "hids5"
+  },
+  {
+   "id": "role",
+   "label": "Decision role",
+   "var": "s6",
+   "groups": [
+    {
+     "key": "1",
+     "codes": [
+      1
+     ]
+    },
+    {
+     "key": "2",
+     "codes": [
+      2
+     ]
+    },
+    {
+     "key": "3",
+     "codes": [
+      3
+     ]
+    }
+   ],
+   "hidden_codes_note": "Code 4 (responsible for implementation/oversight, n=2) is too small to report and is not offered as a slicer value; those respondents remain in every total."
+  },
+  {
+   "id": "itenv",
+   "label": "IT environment",
+   "var": "s7"
+  },
+  {
+   "id": "cloud",
+   "label": "Cloud maturity",
+   "var": "s7",
+   "groups": [
+    {
+     "key": "onprem",
+     "label": "On-premises",
+     "codes": [
+      1,
+      2
+     ]
+    },
+    {
+     "key": "hybrid",
+     "label": "Hybrid",
+     "codes": [
+      3
+     ]
+    },
+    {
+     "key": "cloud",
+     "label": "Cloud",
+     "codes": [
+      4,
+      5
+     ]
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "label": "Find multi-vendor and platform management very or extremely challenging",
+   "question": "q6",
+   "item": "q6_6",
+   "metric": "t2b",
+   "accent": "primary"
+  },
+  {
+   "label": "Run a hybrid IT environment for physical security",
+   "question": "s7",
+   "option": "3",
+   "metric": "pct",
+   "accent": "sky"
+  },
+  {
+   "label": "Have video surveillance deployed",
+   "question": "q1",
+   "option": "q1_1",
+   "metric": "pct",
+   "accent": "teal"
+  },
+  {
+   "label": "Plan to automate operational actions within 12 months",
+   "question": "q2",
+   "item": "q2_9",
+   "option": "2",
+   "metric": "pct",
+   "accent": "primary"
+  },
+  {
+   "label": "Say IT owns software and firmware management",
+   "question": "q11",
+   "item": "q11_5",
+   "option": "1",
+   "metric": "pct",
+   "accent": "sky"
+  },
+  {
+   "label": "Cite multi-vendor complexity as a challenge driver",
+   "question": "q7",
+   "option": "q7_9",
+   "metric": "pct",
+   "accent": "teal"
+  }
+ ],
+ "snapshot_slicers": [
+  "region",
+  "leader",
+  "size"
+ ],
+ "overview": {
+  "countries_slicer": "country",
+  "countries_label": "Countries"
+ },
+ "profile_section": "Respondent profile",
+ "compare_defaults": {
+  "a": "leader:1",
+  "b": "leader:2"
+ },
+ "sig": {
+  "min_base_sig": 30,
+  "min_base_report": 10,
+  "z": 1.96,
+  "min_gap_points": 10
+ },
+ "reconcile_exceptions": [
+  {
+   "question": "q15",
+   "rule": "vendor_item_base",
+   "note": "Vendor ranked tables use the number who ranked each item as the base (labelled 'All Respondents'). Counts must match exactly; percentages are checked on the vendor's item base."
+  },
+  {
+   "question": "q16",
+   "rule": "vendor_item_base",
+   "note": "As q15."
+  },
+  {
+   "question": "S8",
+   "rule": "skip",
+   "note": "Dropped: duplicate of S2 (verified identical by ingest)."
+  },
+  {
+   "question": "FlagS8",
+   "rule": "skip",
+   "note": "Dropped: quality flag, all 'Do not flag'."
+  }
+ ],
+ "assistant": {
+  "initial_chips": 4,
+  "max_suggestions": 5,
+  "threshold": 0.45,
+  "follow_ups": [
+   "Split by region",
+   "Split by leader type",
+   "Show only 20,000+ employees"
+  ],
+  "follow_up_actions": {
+   "Split by region": {
+    "split": "region"
+   },
+   "Split by leader type": {
+    "split": "leader"
+   },
+   "Show only 20,000+ employees": {
+    "filter": {
+     "size": [
+      "6",
+      "7"
+     ]
+    }
+   }
+  },
+  "synonyms": {
+   "multi-vendor": [
+    "multivendor",
+    "multi vendor",
+    "vendors",
+    "platforms"
+   ],
+   "cloud": [
+    "clould",
+    "saas",
+    "hosted",
+    "hybrid"
+   ],
+   "cyber": [
+    "cybersecurity",
+    "security leaders",
+    "ciso",
+    "infosec"
+   ],
+   "barriers": [
+    "blockers",
+    "obstacles",
+    "what stops",
+    "prevent"
+   ],
+   "challenges": [
+    "pain points",
+    "difficulties",
+    "problems",
+    "hardest"
+   ],
+   "ownership": [
+    "owns",
+    "responsible",
+    "accountability",
+    "who owns"
+   ],
+   "us": [
+    "usa",
+    "united states",
+    "america",
+    "american"
+   ]
+  },
+  "questions": [
+   {
+    "id": "challenges",
+    "text": "What are the biggest management challenges?",
+    "keywords": [
+     "challenges",
+     "hardest",
+     "management",
+     "factors"
+    ],
+    "kind": "rank_items",
+    "question": "q6",
+    "metric": "t2b",
+    "also": {
+     "question": "q7",
+     "metric": "pct"
+    }
+   },
+   {
+    "id": "cloud_adoption",
+    "text": "How far along is cloud adoption?",
+    "keywords": [
+     "cloud",
+     "hybrid",
+     "on-premises",
+     "adoption",
+     "management model"
+    ],
+    "kind": "rank_options",
+    "question": "s7",
+    "metric": "pct",
+    "also": {
+     "question": "q4",
+     "metric": "pct",
+     "option": "1"
+    }
+   },
+   {
+    "id": "ownership",
+    "text": "Who owns what in physical security?",
+    "keywords": [
+     "ownership",
+     "owns",
+     "responsibility",
+     "IT",
+     "functions"
+    ],
+    "kind": "grid_top_option",
+    "question": "q11"
+   },
+   {
+    "id": "it_vs_cyber",
+    "text": "Where do IT and cyber leaders disagree most?",
+    "keywords": [
+     "IT",
+     "cyber",
+     "disagree",
+     "differ",
+     "leaders"
+    ],
+    "kind": "compare",
+    "a": {
+     "leader": [
+      "1"
+     ]
+    },
+    "b": {
+     "leader": [
+      "2"
+     ]
+    }
+   },
+   {
+    "id": "multivendor_country",
+    "text": "Which countries struggle most with multi-vendor management?",
+    "keywords": [
+     "multi-vendor",
+     "countries",
+     "country",
+     "struggle",
+     "platform"
+    ],
+    "kind": "by_slicer",
+    "question": "q6",
+    "item": "q6_6",
+    "metric": "t2b",
+    "slicer": "country"
+   },
+   {
+    "id": "outcomes",
+    "text": "What are the outcomes of poor management?",
+    "keywords": [
+     "outcomes",
+     "consequences",
+     "impact",
+     "poor management"
+    ],
+    "kind": "rank_options",
+    "question": "q8",
+    "metric": "pct"
+   },
+   {
+    "id": "barriers",
+    "text": "What blocks cloud or hybrid management?",
+    "keywords": [
+     "barriers",
+     "blocks",
+     "cloud",
+     "hybrid",
+     "prevent"
+    ],
+    "kind": "rank_options",
+    "question": "q15_16",
+    "metric": "top3",
+    "also": {
+     "question": "q15_16",
+     "metric": "rank1"
+    }
+   },
+   {
+    "id": "planned",
+    "text": "What is planned in the next 12 months?",
+    "keywords": [
+     "planned",
+     "plans",
+     "next 12 months",
+     "future",
+     "roadmap"
+    ],
+    "kind": "grid_option",
+    "question": "q2",
+    "option": "2"
+   },
+   {
+    "id": "friction",
+    "text": "Where is the friction between functions?",
+    "keywords": [
+     "friction",
+     "conflict",
+     "between functions",
+     "tension"
+    ],
+    "kind": "rank_options",
+    "question": "q12",
+    "metric": "pct"
+   },
+   {
+    "id": "benefits",
+    "text": "What benefits do leaders expect from collaboration?",
+    "keywords": [
+     "benefits",
+     "collaboration",
+     "expected",
+     "value"
+    ],
+    "kind": "rank_options",
+    "question": "q13",
+    "metric": "pct"
+   },
+   {
+    "id": "governance",
+    "text": "How mature is governance by leader type?",
+    "keywords": [
+     "governance",
+     "maturity",
+     "approach",
+     "leader type"
+    ],
+    "kind": "options_by_slicer",
+    "question": "q9",
+    "slicer": "leader"
+   },
+   {
+    "id": "role_change",
+    "text": "How has the role of physical security changed in three years?",
+    "keywords": [
+     "role",
+     "changed",
+     "three years",
+     "shift",
+     "aligned"
+    ],
+    "kind": "rank_options",
+    "question": "q5",
+    "metric": "pct"
+   },
+   {
+    "id": "actions",
+    "text": "What actions are organisations taking?",
+    "keywords": [
+     "actions",
+     "doing",
+     "steps",
+     "tactical",
+     "initiatives"
+    ],
+    "kind": "rank_options",
+    "question": "q14",
+    "metric": "pct"
+   },
+   {
+    "id": "us_vs_rest",
+    "text": "How does the US differ from everyone else?",
+    "keywords": [
+     "US",
+     "United States",
+     "differ",
+     "rest of world",
+     "america"
+    ],
+    "kind": "compare",
+    "a": {
+     "country": [
+      "16"
+     ]
+    },
+    "b": {
+     "country": [
+      "!16"
+     ]
+    }
+   }
+  ]
+ }
+}

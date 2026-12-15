@@ -1,0 +1,341 @@
+{
+ "study": "axis-ps-2026",
+ "sav_encoding": "UTF-8",
+ "rows_read": 615,
+ "columns_in": 165,
+ "loi_median": "16:14",
+ "loi_median_minutes": 16.2,
+ "columns_dropped": [
+  {
+   "column": "S8",
+   "reason": "identical to s2 (values and labels verified)"
+  },
+  {
+   "column": "Comments",
+   "reason": "configured drop"
+  },
+  {
+   "column": "status",
+   "reason": "configured drop"
+  },
+  {
+   "column": "LOI_Mins",
+   "reason": "configured drop"
+  },
+  {
+   "column": "FlagS8",
+   "reason": "configured drop"
+  },
+  {
+   "column": "s1_17_other",
+   "reason": "free text, empty"
+  },
+  {
+   "column": "s3_13_other",
+   "reason": "free text, empty"
+  },
+  {
+   "column": "s4_9_other",
+   "reason": "free text, empty"
+  },
+  {
+   "column": "s5_9_other",
+   "reason": "free text, empty"
+  },
+  {
+   "column": "s6_7_other",
+   "reason": "free text, empty"
+  },
+  {
+   "column": "q1_9_other",
+   "reason": "free text, empty"
+  },
+  {
+   "column": "q2_13_other",
+   "reason": "free text, empty"
+  },
+  {
+   "column": "q13_11_other",
+   "reason": "free text, empty"
+  },
+  {
+   "column": "q14_11_other",
+   "reason": "free text, empty"
+  },
+  {
+   "column": "q15_9_other",
+   "reason": "free text, empty"
+  },
+  {
+   "column": "q16_9_other",
+   "reason": "free text, empty"
+  }
+ ],
+ "nonempty_other_columns": [],
+ "columns_shipped": 149,
+ "questions_detected": {
+  "single": {
+   "count": 11,
+   "ids": [
+    "s1",
+    "hids1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "hids5",
+    "s6",
+    "s7",
+    "q5",
+    "q9"
+   ]
+  },
+  "multi": {
+   "count": 6,
+   "ids": [
+    "q1",
+    "q7",
+    "q8",
+    "q12",
+    "q13",
+    "q14"
+   ]
+  },
+  "grid": {
+   "count": 6,
+   "ids": [
+    "q2",
+    "q3",
+    "q4",
+    "q6",
+    "q10",
+    "q11"
+   ]
+  },
+  "ranked": {
+   "count": 2,
+   "ids": [
+    "q15",
+    "q16"
+   ]
+  },
+  "ranked_combined": {
+   "count": 1,
+   "ids": [
+    "q15_16"
+   ]
+  }
+ },
+ "options_with_zero_responses": [
+  {
+   "question": "s1",
+   "option": "2",
+   "label": "Brazil"
+  },
+  {
+   "question": "s1",
+   "option": "3",
+   "label": "Canada"
+  },
+  {
+   "question": "s1",
+   "option": "4",
+   "label": "China"
+  },
+  {
+   "question": "s1",
+   "option": "7",
+   "label": "India"
+  },
+  {
+   "question": "s1",
+   "option": "10",
+   "label": "Mexico"
+  },
+  {
+   "question": "s1",
+   "option": "11",
+   "label": "The Netherlands"
+  },
+  {
+   "question": "s1",
+   "option": "17",
+   "label": "Other country (please specify):"
+  },
+  {
+   "question": "s2",
+   "option": "1",
+   "label": "2 to 99 employees"
+  },
+  {
+   "question": "s2",
+   "option": "2",
+   "label": "100 to 499 employees"
+  },
+  {
+   "question": "s2",
+   "option": "3",
+   "label": "500 to 999 employees"
+  },
+  {
+   "question": "s2",
+   "option": "98",
+   "label": "Don't know"
+  },
+  {
+   "question": "s3",
+   "option": "13",
+   "label": "Other (please specify):"
+  },
+  {
+   "question": "s4",
+   "option": "4",
+   "label": "Manager"
+  },
+  {
+   "question": "s4",
+   "option": "5",
+   "label": "Project manager"
+  },
+  {
+   "question": "s4",
+   "option": "6",
+   "label": "Full-time practitioner"
+  },
+  {
+   "question": "s4",
+   "option": "7",
+   "label": "Part-time practitioner"
+  },
+  {
+   "question": "s4",
+   "option": "8",
+   "label": "Outside consultant"
+  },
+  {
+   "question": "s4",
+   "option": "9",
+   "label": "Other (please specify):"
+  },
+  {
+   "question": "s5",
+   "option": "1",
+   "label": "Finance/accounting"
+  },
+  {
+   "question": "s5",
+   "option": "2",
+   "label": "Human resources/training"
+  },
+  {
+   "question": "s5",
+   "option": "4",
+   "label": "Marketing/advertising"
+  },
+  {
+   "question": "s5",
+   "option": "5",
+   "label": "Physical security operations"
+  },
+  {
+   "question": "s5",
+   "option": "7",
+   "label": "Facilities Management"
+  },
+  {
+   "question": "s5",
+   "option": "8",
+   "label": "Sales"
+  },
+  {
+   "question": "s5",
+   "option": "9",
+   "label": "Other (please specify):"
+  },
+  {
+   "question": "s6",
+   "option": "5",
+   "label": "I am not involved in decisions or operations"
+  },
+  {
+   "question": "s6",
+   "option": "6",
+   "label": "My organization does not currently deploy physical security solutions"
+  },
+  {
+   "question": "s6",
+   "option": "7",
+   "label": "Other (please specify):"
+  },
+  {
+   "question": "s6",
+   "option": "98",
+   "label": "Don’t know/does not apply"
+  },
+  {
+   "question": "s7",
+   "option": "98",
+   "label": "Don’t know"
+  },
+  {
+   "question": "q1",
+   "option": "q1_9",
+   "label": "Other (please specify):"
+  },
+  {
+   "question": "q1",
+   "option": "q1_10",
+   "label": "None of the above"
+  },
+  {
+   "question": "q2",
+   "option": "q2_13",
+   "label": "Other (please specify):",
+   "note": "grid item with no answers"
+  },
+  {
+   "question": "q9",
+   "option": "98",
+   "label": "Don’t know"
+  },
+  {
+   "question": "q13",
+   "option": "q13_11",
+   "label": "Other (please specify):"
+  },
+  {
+   "question": "q14",
+   "option": "q14_11",
+   "label": "Other (please specify):"
+  },
+  {
+   "question": "q15",
+   "option": "9",
+   "label": "Other (please specify):"
+  },
+  {
+   "question": "q15",
+   "option": "x1_98",
+   "label": "Don’t know"
+  },
+  {
+   "question": "q16",
+   "option": "9",
+   "label": "Other (please specify):"
+  },
+  {
+   "question": "q16",
+   "option": "x1_98",
+   "label": "Don’t know"
+  }
+ ],
+ "split_sample_bases": {
+  "q15": 318,
+  "q16": 297
+ },
+ "truncated_labels_for_review": [],
+ "scale_label_mismatches": [],
+ "label_fixes_applied": 2,
+ "unsectioned_questions": [],
+ "excel_blocks_parsed": 86
+}

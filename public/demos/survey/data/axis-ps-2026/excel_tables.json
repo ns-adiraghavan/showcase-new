@@ -1,0 +1,2795 @@
+{
+ "source": "axis.xlsx",
+ "sheet": "All Tables",
+ "pct_scale": "0-100",
+ "blocks": [
+  {
+   "title": "S1_In which country are you located?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Australia",
+     "pct": 8.455285,
+     "count": 52
+    },
+    {
+     "label": "France",
+     "pct": 6.504065,
+     "count": 40
+    },
+    {
+     "label": "Germany",
+     "pct": 6.504065,
+     "count": 40
+    },
+    {
+     "label": "Italy",
+     "pct": 6.504065,
+     "count": 40
+    },
+    {
+     "label": "Japan",
+     "pct": 8.292683,
+     "count": 51
+    },
+    {
+     "label": "Singapore",
+     "pct": 8.455285,
+     "count": 52
+    },
+    {
+     "label": "South Korea",
+     "pct": 8.292683,
+     "count": 51
+    },
+    {
+     "label": "Spain",
+     "pct": 6.504065,
+     "count": 40
+    },
+    {
+     "label": "United Kingdom",
+     "pct": 8.130081,
+     "count": 50
+    },
+    {
+     "label": "United States",
+     "pct": 32.357724,
+     "count": 199
+    }
+   ],
+   "prefix": "s1",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "HidS1 - Hidden question based on S1.",
+   "base": 615,
+   "rows": [
+    {
+     "label": "North America",
+     "pct": 32.357724,
+     "count": 199
+    },
+    {
+     "label": "EMEA",
+     "pct": 34.146341,
+     "count": 210
+    },
+    {
+     "label": "APAC",
+     "pct": 33.495935,
+     "count": 206
+    }
+   ],
+   "prefix": "hids1",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "S2_Using your best estimate, how many employees work for your organization worldwide?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "1,000 to 4,999 employees",
+     "pct": 34.308943,
+     "count": 211
+    },
+    {
+     "label": "5,000 to 19,999 employees",
+     "pct": 31.382114,
+     "count": 193
+    },
+    {
+     "label": "20,000 to 49,999 employees",
+     "pct": 22.276423,
+     "count": 137
+    },
+    {
+     "label": "50,000 or more employees",
+     "pct": 12.03252,
+     "count": 74
+    }
+   ],
+   "prefix": "s2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "S3_Which of the following best describes the industry to which your organization belongs?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Banking & Finance",
+     "pct": 8.455285,
+     "count": 52
+    },
+    {
+     "label": "Cities and Municipal services (e.g., public safety, police, urban traffic, public buildings, city IoT infrastructure..)",
+     "pct": 8.130081,
+     "count": 50
+    },
+    {
+     "label": "Commercial real estate",
+     "pct": 8.617886,
+     "count": 53
+    },
+    {
+     "label": "Critical infrastructure (e.g., power & energy, oil & gas, mining, water & waste management)",
+     "pct": 8.455285,
+     "count": 52
+    },
+    {
+     "label": "Education",
+     "pct": 8.455285,
+     "count": 52
+    },
+    {
+     "label": "Government (e.g., military, prison and correction facilities, homeland security and boarder protection,..)",
+     "pct": 8.292683,
+     "count": 51
+    },
+    {
+     "label": "Healthcare (e.g., hospitals, health centers and clinics etc.)",
+     "pct": 8.292683,
+     "count": 51
+    },
+    {
+     "label": "Hospitality (e.g., hotels, travel and tourism, recreation, restaurants etc.)",
+     "pct": 8.455285,
+     "count": 52
+    },
+    {
+     "label": "Industrial & manufacturing (e.g., automotive, machinery and equipment, agriculture and food processing etc.)",
+     "pct": 8.292683,
+     "count": 51
+    },
+    {
+     "label": "Retail",
+     "pct": 8.292683,
+     "count": 51
+    },
+    {
+     "label": "Technology and IT (e.g., data centers, telecommunications and media, cloud computing and internet services etc.)",
+     "pct": 8.130081,
+     "count": 50
+    },
+    {
+     "label": "Transportation (e.g., public transport, cargo and logistics, maritime, traffic, aviation etc.)",
+     "pct": 8.130081,
+     "count": 50
+    }
+   ],
+   "prefix": "s3",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "S4_Which title best describes your position at your organization?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "C-level executive (e.g., CEO, CTO)",
+     "pct": 33.00813,
+     "count": 203
+    },
+    {
+     "label": "Vice president (in charge of one/several large departments)",
+     "pct": 33.658537,
+     "count": 207
+    },
+    {
+     "label": "Director (manage a team of managers and high-level contributors)",
+     "pct": 33.333333,
+     "count": 205
+    }
+   ],
+   "prefix": "s4",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "S5_Which of the following best describes your current department?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "IT",
+     "pct": 51.544715,
+     "count": 317
+    },
+    {
+     "label": "Cyber security",
+     "pct": 48.455285,
+     "count": 298
+    }
+   ],
+   "prefix": "s5",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "HidS5 - Hidden question based on S5.",
+   "base": 615,
+   "rows": [
+    {
+     "label": "IT Leaders",
+     "pct": 51.544715,
+     "count": 317
+    },
+    {
+     "label": "Security Leaders",
+     "pct": 48.455285,
+     "count": 298
+    }
+   ],
+   "prefix": "hids5",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "S6_When it comes to physical security at your organization, what is your level of responsibility when it comes to strategy, governance, and management?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "I am the final decision-maker for strategy, governance, or management",
+     "pct": 23.414634,
+     "count": 144
+    },
+    {
+     "label": "I am part of a team that makes decisions regarding what is used or implemented",
+     "pct": 41.300813,
+     "count": 254
+    },
+    {
+     "label": "I influence decisions related to the implementation of technologies, systems, or their supporting infrastructure",
+     "pct": 34.95935,
+     "count": 215
+    },
+    {
+     "label": "I am responsible for the implementation, management, or operational oversight",
+     "pct": 0.325203,
+     "count": 2
+    }
+   ],
+   "prefix": "s6",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "S7_What best describes your organization’s current IT environment with regards to physical security?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Entirely on-premises infrastructure managed internally",
+     "pct": 13.495935,
+     "count": 83
+    },
+    {
+     "label": "Primarily on-premises infrastructure with limited cloud-based capabilities",
+     "pct": 33.170732,
+     "count": 204
+    },
+    {
+     "label": "Hybrid environment with a mix of on-premises and cloud-managed systems",
+     "pct": 33.495935,
+     "count": 206
+    },
+    {
+     "label": "Primarily cloud-managed environment with some on-premises infrastructure",
+     "pct": 18.373984,
+     "count": 113
+    },
+    {
+     "label": "Entirely cloud-managed environment",
+     "pct": 1.463415,
+     "count": 9
+    }
+   ],
+   "prefix": "s7",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q1_Which of the following physical security solutions are currently deployed within your organization?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Video surveillance / network cameras (e.g., IP security cameras...)",
+     "pct": 70.569106,
+     "count": 434
+    },
+    {
+     "label": "Physical access control systems (e.g., badge readers, keycard systems,..)",
+     "pct": 54.471545,
+     "count": 335
+    },
+    {
+     "label": "Video management systems (VMS) (e.g., software used to view, manage,..)",
+     "pct": 52.195122,
+     "count": 321
+    },
+    {
+     "label": "Intercom and communication systems (e.g., video intercoms, door-entry..)",
+     "pct": 52.357724,
+     "count": 322
+    },
+    {
+     "label": "Environmental monitoring or occupancy detection (e.g., motion sensors,..)",
+     "pct": 24.065041,
+     "count": 148
+    },
+    {
+     "label": "Perimeter protection systems (e.g., fence intrusion detection,..)",
+     "pct": 50.894309,
+     "count": 313
+    },
+    {
+     "label": "Intrusion/burglar alarm systems",
+     "pct": 63.577236,
+     "count": 391
+    },
+    {
+     "label": "Video and Audio analytics (e.g., object detection, intrusion..)",
+     "pct": 44.390244,
+     "count": 273
+    },
+    {
+     "label": "Other (please specify):",
+     "pct": 0.0,
+     "count": 0
+    },
+    {
+     "label": "None of the above",
+     "pct": 0.0,
+     "count": 0
+    }
+   ],
+   "prefix": "q1",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Protect people, property and physical assets",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 96.422764,
+     "count": 593
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 2.276423,
+     "count": 14
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 0.813008,
+     "count": 5
+    },
+    {
+     "label": "No plans",
+     "pct": 0.325203,
+     "count": 2
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Control and monitor physical access",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 87.154472,
+     "count": 536
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 11.869919,
+     "count": 73
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 0.97561,
+     "count": 6
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Investigate incidents and provide evidence",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 73.98374,
+     "count": 455
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 24.390244,
+     "count": 150
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 1.463415,
+     "count": 9
+    },
+    {
+     "label": "No plans",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Improve safety and reduce organizational risk",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 74.308943,
+     "count": 457
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 23.577236,
+     "count": 145
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 2.113821,
+     "count": 13
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Support regulatory, audit or compliance requirements",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 73.170732,
+     "count": 450
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 24.878049,
+     "count": 153
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 1.626016,
+     "count": 10
+    },
+    {
+     "label": "No plans",
+     "pct": 0.325203,
+     "count": 2
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Monitor buildings, sites and physical operations",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 85.04065,
+     "count": 523
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 12.682927,
+     "count": 78
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 2.113821,
+     "count": 13
+    },
+    {
+     "label": "No plans",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Improve operational efficiency and resource utilization",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 61.626016,
+     "count": 379
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 34.796748,
+     "count": 214
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 3.089431,
+     "count": 19
+    },
+    {
+     "label": "No plans",
+     "pct": 0.487805,
+     "count": 3
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Manage customer, employee or visitor experiences",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 74.796748,
+     "count": 460
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 20.650407,
+     "count": 127
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 3.902439,
+     "count": 24
+    },
+    {
+     "label": "No plans",
+     "pct": 0.487805,
+     "count": 3
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Automate operational actions or workflows",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 11.707317,
+     "count": 72
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 75.121951,
+     "count": 462
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 12.03252,
+     "count": 74
+    },
+    {
+     "label": "No plans",
+     "pct": 0.97561,
+     "count": 6
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Generate operational or business insights",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 17.723577,
+     "count": 109
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 77.073171,
+     "count": 474
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 4.552846,
+     "count": 28
+    },
+    {
+     "label": "No plans",
+     "pct": 0.650407,
+     "count": 4
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Improve asset performance and maintenance",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 23.414634,
+     "count": 144
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 72.845528,
+     "count": 448
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 3.089431,
+     "count": 19
+    },
+    {
+     "label": "No plans",
+     "pct": 0.487805,
+     "count": 3
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q2_Which of the following purposes does your organization currently use, or plan to use physical security for? - Risk mitigation and insurance coverage",
+   "base": 615,
+   "rows": [
+    {
+     "label": "In use today",
+     "pct": 88.130081,
+     "count": 542
+    },
+    {
+     "label": "Planned within the next 12 months",
+     "pct": 10.569106,
+     "count": 65
+    },
+    {
+     "label": "Planned in more than 12 months",
+     "pct": 0.813008,
+     "count": 5
+    },
+    {
+     "label": "No plans",
+     "pct": 0.162602,
+     "count": 1
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.325203,
+     "count": 2
+    }
+   ],
+   "prefix": "q2",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Technology, network, and cloud architecture",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not involved",
+     "pct": 0.162602,
+     "count": 1
+    },
+    {
+     "label": "Consulted of Informed",
+     "pct": 1.626016,
+     "count": 10
+    },
+    {
+     "label": "Sets standards or provides supporting services",
+     "pct": 1.463415,
+     "count": 9
+    },
+    {
+     "label": "Shares responsibility with other functions",
+     "pct": 7.96748,
+     "count": 49
+    },
+    {
+     "label": "Holds primary responsibility",
+     "pct": 88.780488,
+     "count": 546
+    }
+   ],
+   "prefix": "q3",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Device onboarding, configuration and integration",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Consulted of Informed",
+     "pct": 1.95122,
+     "count": 12
+    },
+    {
+     "label": "Sets standards or provides supporting services",
+     "pct": 7.479675,
+     "count": 46
+    },
+    {
+     "label": "Shares responsibility with other functions",
+     "pct": 77.560976,
+     "count": 477
+    },
+    {
+     "label": "Holds primary responsibility",
+     "pct": 13.00813,
+     "count": 80
+    }
+   ],
+   "prefix": "q3",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Cybersecurity, vulnerability, and access management",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not involved",
+     "pct": 0.162602,
+     "count": 1
+    },
+    {
+     "label": "Consulted of Informed",
+     "pct": 1.300813,
+     "count": 8
+    },
+    {
+     "label": "Sets standards or provides supporting services",
+     "pct": 1.95122,
+     "count": 12
+    },
+    {
+     "label": "Shares responsibility with other functions",
+     "pct": 13.658537,
+     "count": 84
+    },
+    {
+     "label": "Holds primary responsibility",
+     "pct": 82.926829,
+     "count": 510
+    }
+   ],
+   "prefix": "q3",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Software and firmware management",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Consulted of Informed",
+     "pct": 0.650407,
+     "count": 4
+    },
+    {
+     "label": "Sets standards or provides supporting services",
+     "pct": 4.552846,
+     "count": 28
+    },
+    {
+     "label": "Shares responsibility with other functions",
+     "pct": 24.227642,
+     "count": 149
+    },
+    {
+     "label": "Holds primary responsibility",
+     "pct": 70.406504,
+     "count": 433
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q3",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Operational monitoring and service management",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Consulted of Informed",
+     "pct": 2.276423,
+     "count": 14
+    },
+    {
+     "label": "Sets standards or provides supporting services",
+     "pct": 50.243902,
+     "count": 309
+    },
+    {
+     "label": "Shares responsibility with other functions",
+     "pct": 37.398374,
+     "count": 230
+    },
+    {
+     "label": "Holds primary responsibility",
+     "pct": 10.081301,
+     "count": 62
+    }
+   ],
+   "prefix": "q3",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Data governance, compliance, and risk management",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not involved",
+     "pct": 0.162602,
+     "count": 1
+    },
+    {
+     "label": "Consulted of Informed",
+     "pct": 0.650407,
+     "count": 4
+    },
+    {
+     "label": "Sets standards or provides supporting services",
+     "pct": 5.203252,
+     "count": 32
+    },
+    {
+     "label": "Shares responsibility with other functions",
+     "pct": 62.113821,
+     "count": 382
+    },
+    {
+     "label": "Holds primary responsibility",
+     "pct": 31.869919,
+     "count": 196
+    }
+   ],
+   "prefix": "q3",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - Asset lifecycle planning, replacement, and decommissioning",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not involved",
+     "pct": 0.162602,
+     "count": 1
+    },
+    {
+     "label": "Consulted of Informed",
+     "pct": 1.300813,
+     "count": 8
+    },
+    {
+     "label": "Sets standards or provides supporting services",
+     "pct": 20.97561,
+     "count": 129
+    },
+    {
+     "label": "Shares responsibility with other functions",
+     "pct": 69.918699,
+     "count": 430
+    },
+    {
+     "label": "Holds primary responsibility",
+     "pct": 7.642276,
+     "count": 47
+    }
+   ],
+   "prefix": "q3",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q3_What level of involvement does your organization’s IT function currently have in each of the following areas of physical security? - AI governance and oversight",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Consulted of Informed",
+     "pct": 5.853659,
+     "count": 36
+    },
+    {
+     "label": "Sets standards or provides supporting services",
+     "pct": 47.479675,
+     "count": 292
+    },
+    {
+     "label": "Shares responsibility with other functions",
+     "pct": 11.382114,
+     "count": 70
+    },
+    {
+     "label": "Holds primary responsibility",
+     "pct": 35.284553,
+     "count": 217
+    }
+   ],
+   "prefix": "q3",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q4_Which of the following statements best describes your organization’s primary management model for physical security? - Individually managed systems with limited central visibility",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Currently in place or already implemented",
+     "pct": 55.121951,
+     "count": 339
+    },
+    {
+     "label": "Planned or planning to implement",
+     "pct": 42.601626,
+     "count": 262
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 2.276423,
+     "count": 14
+    }
+   ],
+   "prefix": "q4",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q4_Which of the following statements best describes your organization’s primary management model for physical security? - Centrally managed on-premises systems",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Currently in place or already implemented",
+     "pct": 84.552846,
+     "count": 520
+    },
+    {
+     "label": "Planned or planning to implement",
+     "pct": 14.634146,
+     "count": 90
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.813008,
+     "count": 5
+    }
+   ],
+   "prefix": "q4",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q4_Which of the following statements best describes your organization’s primary management model for physical security? - Centrally managed cloud-based systems",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Currently in place or already implemented",
+     "pct": 61.95122,
+     "count": 381
+    },
+    {
+     "label": "Planned or planning to implement",
+     "pct": 36.747967,
+     "count": 226
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 1.300813,
+     "count": 8
+    }
+   ],
+   "prefix": "q4",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q4_Which of the following statements best describes your organization’s primary management model for physical security? - Centrally managed hybrid environments",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Currently in place or already implemented",
+     "pct": 55.284553,
+     "count": 340
+    },
+    {
+     "label": "Planned or planning to implement",
+     "pct": 44.227642,
+     "count": 272
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.487805,
+     "count": 3
+    }
+   ],
+   "prefix": "q4",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q4_Which of the following statements best describes your organization’s primary management model for physical security? - Multiple management models depending on business requirements",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Currently in place or already implemented",
+     "pct": 30.569106,
+     "count": 188
+    },
+    {
+     "label": "Planned or planning to implement",
+     "pct": 68.617886,
+     "count": 422
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.813008,
+     "count": 5
+    }
+   ],
+   "prefix": "q4",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q5_Comparing three years ago to now, how has the role of physical security changed within your organization?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "It remains primarily a physical security responsibility",
+     "pct": 3.739837,
+     "count": 23
+    },
+    {
+     "label": "It remains primarily an operations responsibility",
+     "pct": 2.601626,
+     "count": 16
+    },
+    {
+     "label": "It remains primarily a facilities responsibility",
+     "pct": 9.268293,
+     "count": 57
+    },
+    {
+     "label": "It has become more closely aligned with cybersecurity initiatives",
+     "pct": 14.471545,
+     "count": 89
+    },
+    {
+     "label": "It has become more closely aligned with enterprise IT initiatives",
+     "pct": 18.536585,
+     "count": 114
+    },
+    {
+     "label": "It has become more closely aligned with operational technology initiatives",
+     "pct": 35.934959,
+     "count": 221
+    },
+    {
+     "label": "It has become part of broader digital transformation initiatives",
+     "pct": 14.796748,
+     "count": 91
+    },
+    {
+     "label": "It has become an enterprise-wide strategic capability",
+     "pct": 0.650407,
+     "count": 4
+    }
+   ],
+   "prefix": "q5",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q6_How challenging are the following activities when managing physical security across your organization - Device inventory, onboarding, and configuration",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not at all challenging",
+     "pct": 4.552846,
+     "count": 28
+    },
+    {
+     "label": "Slightly challenging",
+     "pct": 21.95122,
+     "count": 135
+    },
+    {
+     "label": "Moderately challenging",
+     "pct": 33.658537,
+     "count": 207
+    },
+    {
+     "label": "Very Challenging",
+     "pct": 31.219512,
+     "count": 192
+    },
+    {
+     "label": "Extremely Challenging",
+     "pct": 8.617886,
+     "count": 53
+    }
+   ],
+   "prefix": "q6",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q6_How challenging are the following activities when managing physical security across your organization - Enterprise systems integration, and scalability",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not at all challenging",
+     "pct": 1.463415,
+     "count": 9
+    },
+    {
+     "label": "Slightly challenging",
+     "pct": 10.894309,
+     "count": 67
+    },
+    {
+     "label": "Moderately challenging",
+     "pct": 38.211382,
+     "count": 235
+    },
+    {
+     "label": "Very Challenging",
+     "pct": 34.146341,
+     "count": 210
+    },
+    {
+     "label": "Extremely Challenging",
+     "pct": 15.284553,
+     "count": 94
+    }
+   ],
+   "prefix": "q6",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q6_How challenging are the following activities when managing physical security across your organization - Device health, software and firmware management",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not at all challenging",
+     "pct": 3.414634,
+     "count": 21
+    },
+    {
+     "label": "Slightly challenging",
+     "pct": 25.04065,
+     "count": 154
+    },
+    {
+     "label": "Moderately challenging",
+     "pct": 28.780488,
+     "count": 177
+    },
+    {
+     "label": "Very Challenging",
+     "pct": 34.796748,
+     "count": 214
+    },
+    {
+     "label": "Extremely Challenging",
+     "pct": 7.96748,
+     "count": 49
+    }
+   ],
+   "prefix": "q6",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q6_How challenging are the following activities when managing physical security across your organization - Cybersecurity, vulnerability and access management",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not at all challenging",
+     "pct": 1.95122,
+     "count": 12
+    },
+    {
+     "label": "Slightly challenging",
+     "pct": 21.300813,
+     "count": 131
+    },
+    {
+     "label": "Moderately challenging",
+     "pct": 16.260163,
+     "count": 100
+    },
+    {
+     "label": "Very Challenging",
+     "pct": 31.544715,
+     "count": 194
+    },
+    {
+     "label": "Extremely Challenging",
+     "pct": 28.943089,
+     "count": 178
+    }
+   ],
+   "prefix": "q6",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q6_How challenging are the following activities when managing physical security across your organization - Compliance, audit and data governance",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not at all challenging",
+     "pct": 1.463415,
+     "count": 9
+    },
+    {
+     "label": "Slightly challenging",
+     "pct": 22.601626,
+     "count": 139
+    },
+    {
+     "label": "Moderately challenging",
+     "pct": 30.406504,
+     "count": 187
+    },
+    {
+     "label": "Very Challenging",
+     "pct": 35.772358,
+     "count": 220
+    },
+    {
+     "label": "Extremely Challenging",
+     "pct": 9.756098,
+     "count": 60
+    }
+   ],
+   "prefix": "q6",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q6_How challenging are the following activities when managing physical security across your organization - Multi-vendor and platform management",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not at all challenging",
+     "pct": 0.97561,
+     "count": 6
+    },
+    {
+     "label": "Slightly challenging",
+     "pct": 8.780488,
+     "count": 54
+    },
+    {
+     "label": "Moderately challenging",
+     "pct": 24.227642,
+     "count": 149
+    },
+    {
+     "label": "Very Challenging",
+     "pct": 23.577236,
+     "count": 145
+    },
+    {
+     "label": "Extremely Challenging",
+     "pct": 42.276423,
+     "count": 260
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q6",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q6_How challenging are the following activities when managing physical security across your organization - Device lifecycle and end of support management",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not at all challenging",
+     "pct": 3.577236,
+     "count": 22
+    },
+    {
+     "label": "Slightly challenging",
+     "pct": 24.065041,
+     "count": 148
+    },
+    {
+     "label": "Moderately challenging",
+     "pct": 33.333333,
+     "count": 205
+    },
+    {
+     "label": "Very Challenging",
+     "pct": 29.268293,
+     "count": 180
+    },
+    {
+     "label": "Extremely Challenging",
+     "pct": 9.756098,
+     "count": 60
+    }
+   ],
+   "prefix": "q6",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q6_How challenging are the following activities when managing physical security across your organization - AI governance and oversight",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Not at all challenging",
+     "pct": 0.97561,
+     "count": 6
+    },
+    {
+     "label": "Slightly challenging",
+     "pct": 24.552846,
+     "count": 151
+    },
+    {
+     "label": "Moderately challenging",
+     "pct": 25.365854,
+     "count": 156
+    },
+    {
+     "label": "Very Challenging",
+     "pct": 33.333333,
+     "count": 205
+    },
+    {
+     "label": "Extremely Challenging",
+     "pct": 15.772358,
+     "count": 97
+    }
+   ],
+   "prefix": "q6",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q7_What factors contribute the most to the management challenges your organization experiences?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Unclear ownership, accountability, or division of responsibilities",
+     "pct": 42.764228,
+     "count": 263
+    },
+    {
+     "label": "Misaligned priorities, processes, or policies across functions",
+     "pct": 35.772358,
+     "count": 220
+    },
+    {
+     "label": "Insufficient budget or executive support",
+     "pct": 38.373984,
+     "count": 236
+    },
+    {
+     "label": "Inconsistent standards or governance across sites or regions",
+     "pct": 38.04878,
+     "count": 234
+    },
+    {
+     "label": "Internal skills or capacity gaps",
+     "pct": 46.01626,
+     "count": 283
+    },
+    {
+     "label": "Dependence on external partners or unclear partner responsibilities",
+     "pct": 39.349593,
+     "count": 242
+    },
+    {
+     "label": "Legacy infrastructure or technical debt",
+     "pct": 44.715447,
+     "count": 275
+    },
+    {
+     "label": "Incomplete asset, device, or software visibility",
+     "pct": 34.634146,
+     "count": 213
+    },
+    {
+     "label": "Multi-vendor complexity or limited interoperability",
+     "pct": 50.243902,
+     "count": 309
+    },
+    {
+     "label": "Too many manual processes or limited remote-management capabilities",
+     "pct": 35.121951,
+     "count": 216
+    },
+    {
+     "label": "Cybersecurity, privacy, or regulatory requirements",
+     "pct": 48.292683,
+     "count": 297
+    },
+    {
+     "label": "Scale and complexity across sites, regions, or growing device estates",
+     "pct": 45.04065,
+     "count": 277
+    },
+    {
+     "label": "Don’t know/Not applicable",
+     "pct": 0.325203,
+     "count": 2
+    }
+   ],
+   "prefix": "q7",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q8_Which of the following outcomes has your organization experienced as a result of challenges managing network-connected physical security?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Reduced operational resilience (e.g., security operations..)",
+     "pct": 25.691057,
+     "count": 158
+    },
+    {
+     "label": "Slow response to, or missed, security incidents",
+     "pct": 38.373984,
+     "count": 236
+    },
+    {
+     "label": "Higher support or management costs",
+     "pct": 40.0,
+     "count": 246
+    },
+    {
+     "label": "Slower deployment of new technologies or capabilities",
+     "pct": 32.03252,
+     "count": 197
+    },
+    {
+     "label": "Difficulty scaling and maintaining consistency across sites or regions",
+     "pct": 53.98374,
+     "count": 332
+    },
+    {
+     "label": "Increased compliance, audit or regulatory risk",
+     "pct": 46.829268,
+     "count": 288
+    },
+    {
+     "label": "Operational inefficiency or duplicated effort across functions",
+     "pct": 50.569106,
+     "count": 311
+    },
+    {
+     "label": "Delayed maintenance, updates or replacement of physical security assets",
+     "pct": 46.829268,
+     "count": 288
+    },
+    {
+     "label": "Delayed innovation or missed opportunities to create additional value",
+     "pct": 42.113821,
+     "count": 259
+    },
+    {
+     "label": "Don’t know / Not applicable",
+     "pct": 0.487805,
+     "count": 3
+    }
+   ],
+   "prefix": "q8",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q9_Which of the following best describes your organization’s current approach to managing physical security?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Individual sites or teams manage systems independently",
+     "pct": 2.113821,
+     "count": 13
+    },
+    {
+     "label": "Multiple deployments exist but there is no common strategy or standard in place",
+     "pct": 2.601626,
+     "count": 16
+    },
+    {
+     "label": "A common strategy or set of standards are in place but are not consistently enforced",
+     "pct": 3.414634,
+     "count": 21
+    },
+    {
+     "label": "An enterprise strategy and documented governance model are in place",
+     "pct": 29.918699,
+     "count": 184
+    },
+    {
+     "label": "Physical security controls are actively monitored through regular inspections, audits and incident reporting",
+     "pct": 20.97561,
+     "count": 129
+    },
+    {
+     "label": "Physical security monitoring and risk management are integrated into the organization’s overall risk management and..",
+     "pct": 36.747967,
+     "count": 226
+    },
+    {
+     "label": "Physical security is proactively managed and continuously improved",
+     "pct": 4.227642,
+     "count": 26
+    }
+   ],
+   "prefix": "q9",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Business and security requirements (e.g., defining objectives,..)",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Independently",
+     "pct": 1.463415,
+     "count": 9
+    },
+    {
+     "label": "As needed",
+     "pct": 6.341463,
+     "count": 39
+    },
+    {
+     "label": "Through defined processes",
+     "pct": 9.756098,
+     "count": 60
+    },
+    {
+     "label": "Shared governance in selected areas",
+     "pct": 56.747967,
+     "count": 349
+    },
+    {
+     "label": "Integrated collaboration and governance",
+     "pct": 25.691057,
+     "count": 158
+    }
+   ],
+   "prefix": "q10",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Technology, network and cloud architecture (e.g., determining how..)",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Independently",
+     "pct": 3.739837,
+     "count": 23
+    },
+    {
+     "label": "As needed",
+     "pct": 25.203252,
+     "count": 155
+    },
+    {
+     "label": "Through defined processes",
+     "pct": 7.317073,
+     "count": 45
+    },
+    {
+     "label": "Shared governance in selected areas",
+     "pct": 11.382114,
+     "count": 70
+    },
+    {
+     "label": "Integrated collaboration and governance",
+     "pct": 52.357724,
+     "count": 322
+    }
+   ],
+   "prefix": "q10",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Product selection, procurement and investment approval",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Independently",
+     "pct": 1.300813,
+     "count": 8
+    },
+    {
+     "label": "As needed",
+     "pct": 4.065041,
+     "count": 25
+    },
+    {
+     "label": "Through defined processes",
+     "pct": 22.764228,
+     "count": 140
+    },
+    {
+     "label": "Shared governance in selected areas",
+     "pct": 59.674797,
+     "count": 367
+    },
+    {
+     "label": "Integrated collaboration and governance",
+     "pct": 12.195122,
+     "count": 75
+    }
+   ],
+   "prefix": "q10",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Device onboarding, configuration and inventory",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Independently",
+     "pct": 2.113821,
+     "count": 13
+    },
+    {
+     "label": "As needed",
+     "pct": 7.317073,
+     "count": 45
+    },
+    {
+     "label": "Through defined processes",
+     "pct": 38.211382,
+     "count": 235
+    },
+    {
+     "label": "Shared governance in selected areas",
+     "pct": 43.089431,
+     "count": 265
+    },
+    {
+     "label": "Integrated collaboration and governance",
+     "pct": 9.268293,
+     "count": 57
+    }
+   ],
+   "prefix": "q10",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Software and firmware management",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Independently",
+     "pct": 3.089431,
+     "count": 19
+    },
+    {
+     "label": "As needed",
+     "pct": 15.121951,
+     "count": 93
+    },
+    {
+     "label": "Through defined processes",
+     "pct": 23.902439,
+     "count": 147
+    },
+    {
+     "label": "Shared governance in selected areas",
+     "pct": 8.780488,
+     "count": 54
+    },
+    {
+     "label": "Integrated collaboration and governance",
+     "pct": 49.105691,
+     "count": 302
+    }
+   ],
+   "prefix": "q10",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Operational monitoring and incident escalation",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Independently",
+     "pct": 1.463415,
+     "count": 9
+    },
+    {
+     "label": "As needed",
+     "pct": 4.878049,
+     "count": 30
+    },
+    {
+     "label": "Through defined processes",
+     "pct": 54.308943,
+     "count": 334
+    },
+    {
+     "label": "Shared governance in selected areas",
+     "pct": 25.04065,
+     "count": 154
+    },
+    {
+     "label": "Integrated collaboration and governance",
+     "pct": 14.308943,
+     "count": 88
+    }
+   ],
+   "prefix": "q10",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Data governance, compliance and audit",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Independently",
+     "pct": 4.390244,
+     "count": 27
+    },
+    {
+     "label": "As needed",
+     "pct": 17.073171,
+     "count": 105
+    },
+    {
+     "label": "Through defined processes",
+     "pct": 21.300813,
+     "count": 131
+    },
+    {
+     "label": "Shared governance in selected areas",
+     "pct": 47.642276,
+     "count": 293
+    },
+    {
+     "label": "Integrated collaboration and governance",
+     "pct": 9.593496,
+     "count": 59
+    }
+   ],
+   "prefix": "q10",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - Lifecycle, end-of-support and decommissioning",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Independently",
+     "pct": 1.463415,
+     "count": 9
+    },
+    {
+     "label": "As needed",
+     "pct": 4.552846,
+     "count": 28
+    },
+    {
+     "label": "Through defined processes",
+     "pct": 27.96748,
+     "count": 172
+    },
+    {
+     "label": "Shared governance in selected areas",
+     "pct": 57.723577,
+     "count": 355
+    },
+    {
+     "label": "Integrated collaboration and governance",
+     "pct": 8.292683,
+     "count": 51
+    }
+   ],
+   "prefix": "q10",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q10_How would you describe the collaboration between the functions/departments when it comes to physical security technologies and systems? - AI governance and oversight (e.g., establishing policies,..)",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Independently",
+     "pct": 4.552846,
+     "count": 28
+    },
+    {
+     "label": "As needed",
+     "pct": 28.292683,
+     "count": 174
+    },
+    {
+     "label": "Through defined processes",
+     "pct": 37.398374,
+     "count": 230
+    },
+    {
+     "label": "Shared governance in selected areas",
+     "pct": 21.626016,
+     "count": 133
+    },
+    {
+     "label": "Integrated collaboration and governance",
+     "pct": 8.130081,
+     "count": 50
+    }
+   ],
+   "prefix": "q10",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Business and security requirements (e.g., defining objectives,..)",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Information Technology (IT)",
+     "pct": 8.130081,
+     "count": 50
+    },
+    {
+     "label": "Cybersecurity",
+     "pct": 3.414634,
+     "count": 21
+    },
+    {
+     "label": "Physical Security",
+     "pct": 50.569106,
+     "count": 311
+    },
+    {
+     "label": "Facilities",
+     "pct": 1.300813,
+     "count": 8
+    },
+    {
+     "label": "Operations",
+     "pct": 29.105691,
+     "count": 179
+    },
+    {
+     "label": "Shared Responsibility",
+     "pct": 7.479675,
+     "count": 46
+    }
+   ],
+   "prefix": "q11",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Technology, network and cloud architecture (e.g., determining how..)",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Information Technology (IT)",
+     "pct": 86.99187,
+     "count": 535
+    },
+    {
+     "label": "Cybersecurity",
+     "pct": 6.99187,
+     "count": 43
+    },
+    {
+     "label": "Physical Security",
+     "pct": 1.300813,
+     "count": 8
+    },
+    {
+     "label": "Facilities",
+     "pct": 0.650407,
+     "count": 4
+    },
+    {
+     "label": "Operations",
+     "pct": 0.813008,
+     "count": 5
+    },
+    {
+     "label": "Shared Responsibility",
+     "pct": 3.252033,
+     "count": 20
+    }
+   ],
+   "prefix": "q11",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Product selection, procurement and investment approval",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Information Technology (IT)",
+     "pct": 5.203252,
+     "count": 32
+    },
+    {
+     "label": "Cybersecurity",
+     "pct": 29.430894,
+     "count": 181
+    },
+    {
+     "label": "Physical Security",
+     "pct": 1.788618,
+     "count": 11
+    },
+    {
+     "label": "Facilities",
+     "pct": 26.178862,
+     "count": 161
+    },
+    {
+     "label": "Operations",
+     "pct": 4.715447,
+     "count": 29
+    },
+    {
+     "label": "Shared Responsibility",
+     "pct": 32.682927,
+     "count": 201
+    }
+   ],
+   "prefix": "q11",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Device onboarding, configuration and inventory",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Information Technology (IT)",
+     "pct": 57.235772,
+     "count": 352
+    },
+    {
+     "label": "Cybersecurity",
+     "pct": 2.926829,
+     "count": 18
+    },
+    {
+     "label": "Physical Security",
+     "pct": 27.642276,
+     "count": 170
+    },
+    {
+     "label": "Facilities",
+     "pct": 1.626016,
+     "count": 10
+    },
+    {
+     "label": "Operations",
+     "pct": 2.113821,
+     "count": 13
+    },
+    {
+     "label": "Shared Responsibility",
+     "pct": 8.455285,
+     "count": 52
+    }
+   ],
+   "prefix": "q11",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Software and firmware management",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Information Technology (IT)",
+     "pct": 90.569106,
+     "count": 557
+    },
+    {
+     "label": "Cybersecurity",
+     "pct": 4.065041,
+     "count": 25
+    },
+    {
+     "label": "Physical Security",
+     "pct": 1.788618,
+     "count": 11
+    },
+    {
+     "label": "Facilities",
+     "pct": 0.97561,
+     "count": 6
+    },
+    {
+     "label": "Operations",
+     "pct": 0.97561,
+     "count": 6
+    },
+    {
+     "label": "Shared Responsibility",
+     "pct": 1.626016,
+     "count": 10
+    }
+   ],
+   "prefix": "q11",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Operational monitoring and incident escalation",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Information Technology (IT)",
+     "pct": 4.878049,
+     "count": 30
+    },
+    {
+     "label": "Cybersecurity",
+     "pct": 22.276423,
+     "count": 137
+    },
+    {
+     "label": "Physical Security",
+     "pct": 6.341463,
+     "count": 39
+    },
+    {
+     "label": "Facilities",
+     "pct": 2.439024,
+     "count": 15
+    },
+    {
+     "label": "Operations",
+     "pct": 5.528455,
+     "count": 34
+    },
+    {
+     "label": "Shared Responsibility",
+     "pct": 58.536585,
+     "count": 360
+    }
+   ],
+   "prefix": "q11",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Data governance, compliance and audit",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Information Technology (IT)",
+     "pct": 5.04065,
+     "count": 31
+    },
+    {
+     "label": "Cybersecurity",
+     "pct": 37.235772,
+     "count": 229
+    },
+    {
+     "label": "Physical Security",
+     "pct": 2.439024,
+     "count": 15
+    },
+    {
+     "label": "Facilities",
+     "pct": 1.788618,
+     "count": 11
+    },
+    {
+     "label": "Operations",
+     "pct": 1.300813,
+     "count": 8
+    },
+    {
+     "label": "Shared Responsibility",
+     "pct": 52.195122,
+     "count": 321
+    }
+   ],
+   "prefix": "q11",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - Lifecycle, end-of-support and decommissioning",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Information Technology (IT)",
+     "pct": 8.455285,
+     "count": 52
+    },
+    {
+     "label": "Cybersecurity",
+     "pct": 7.154472,
+     "count": 44
+    },
+    {
+     "label": "Physical Security",
+     "pct": 3.577236,
+     "count": 22
+    },
+    {
+     "label": "Facilities",
+     "pct": 2.439024,
+     "count": 15
+    },
+    {
+     "label": "Operations",
+     "pct": 2.439024,
+     "count": 15
+    },
+    {
+     "label": "Shared Responsibility",
+     "pct": 75.934959,
+     "count": 467
+    }
+   ],
+   "prefix": "q11",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q11_Which function or department holds primary responsibility for each of the following areas of physical security? - AI governance and oversight (e.g., establishing policies,..)",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Information Technology (IT)",
+     "pct": 5.691057,
+     "count": 35
+    },
+    {
+     "label": "Cybersecurity",
+     "pct": 61.138211,
+     "count": 376
+    },
+    {
+     "label": "Physical Security",
+     "pct": 1.788618,
+     "count": 11
+    },
+    {
+     "label": "Facilities",
+     "pct": 0.813008,
+     "count": 5
+    },
+    {
+     "label": "Operations",
+     "pct": 0.97561,
+     "count": 6
+    },
+    {
+     "label": "Shared Responsibility",
+     "pct": 29.430894,
+     "count": 181
+    },
+    {
+     "label": "Don’t know/does not apply",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q11",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q12_Which factors create greatest friction between functions or departments involved in physical security?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Unclear decision rights, ownership or responsibility",
+     "pct": 47.479675,
+     "count": 292
+    },
+    {
+     "label": "Different priorities or objectives across functions",
+     "pct": 38.373984,
+     "count": 236
+    },
+    {
+     "label": "Separate budgets or funding responsibilities",
+     "pct": 37.235772,
+     "count": 229
+    },
+    {
+     "label": "Different risk tolerances or security requirements",
+     "pct": 30.731707,
+     "count": 189
+    },
+    {
+     "label": "Inconsistent processes, policies or standards",
+     "pct": 40.487805,
+     "count": 249
+    },
+    {
+     "label": "Lack of shared governance and coordination",
+     "pct": 47.642276,
+     "count": 293
+    },
+    {
+     "label": "Different terminology, expertise or ways of working",
+     "pct": 41.138211,
+     "count": 253
+    },
+    {
+     "label": "Don’t know",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q12",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q13_Which of the following benefits have you experienced or anticipate through stronger collaboration between IT, Cybersecurity, Physical Security, Facilities, and Operations..?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Stronger cybersecurity and vulnerability management",
+     "pct": 62.276423,
+     "count": 383
+    },
+    {
+     "label": "Improved operational resilience",
+     "pct": 43.902439,
+     "count": 270
+    },
+    {
+     "label": "Clearer ownership, accountability and governance",
+     "pct": 47.642276,
+     "count": 293
+    },
+    {
+     "label": "Better device and software visibility and management",
+     "pct": 52.03252,
+     "count": 320
+    },
+    {
+     "label": "More effective lifecycle and replacement planning",
+     "pct": 45.203252,
+     "count": 278
+    },
+    {
+     "label": "Faster technology deployment and scalability across sites",
+     "pct": 50.894309,
+     "count": 313
+    },
+    {
+     "label": "Better integration with enterprise systems",
+     "pct": 50.569106,
+     "count": 311
+    },
+    {
+     "label": "Improved regulatory or audit readiness",
+     "pct": 41.138211,
+     "count": 253
+    },
+    {
+     "label": "Lower support or management costs",
+     "pct": 36.422764,
+     "count": 224
+    },
+    {
+     "label": "More operational or business value from data",
+     "pct": 44.065041,
+     "count": 271
+    },
+    {
+     "label": "Other (please specify):",
+     "pct": 0.0,
+     "count": 0
+    },
+    {
+     "label": "Don’t know",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q13",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q14_Which tactical actions are you taking to improve your organization’s ability to manage physical security securely to realize greater value from it?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Establishing clearer cross-functional governance and accountability (e.g., decision rights, ownership,..)",
+     "pct": 31.707317,
+     "count": 195
+    },
+    {
+     "label": "Improving collaboration and communication between functions",
+     "pct": 47.317073,
+     "count": 291
+    },
+    {
+     "label": "Establishing common enterprise standards and management practices",
+     "pct": 47.642276,
+     "count": 293
+    },
+    {
+     "label": "Improving centralized asset visibility and device management (e.g., device and software inventory,..)",
+     "pct": 25.691057,
+     "count": 158
+    },
+    {
+     "label": "Integrating physical security with enterprise IT management tools and processes",
+     "pct": 51.869919,
+     "count": 319
+    },
+    {
+     "label": "Strengthening cybersecurity and lifecycle-management",
+     "pct": 58.211382,
+     "count": 358
+    },
+    {
+     "label": "Modernizing legacy infrastructure and management architecture",
+     "pct": 51.056911,
+     "count": 314
+    },
+    {
+     "label": "Expanding cloud, edge or hybrid-management capabilities",
+     "pct": 51.707317,
+     "count": 318
+    },
+    {
+     "label": "Strengthening data and AI governance",
+     "pct": 57.235772,
+     "count": 352
+    },
+    {
+     "label": "Building internal skills, resources and support needed to manage physical security as an enterprise infrastructure",
+     "pct": 50.731707,
+     "count": 312
+    },
+    {
+     "label": "Other (please specify):",
+     "pct": 0.0,
+     "count": 0
+    },
+    {
+     "label": "Don’t know",
+     "pct": 0.162602,
+     "count": 1
+    }
+   ],
+   "prefix": "q14",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Data residency or local-hosting requirements",
+   "base": 143,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 16.783217,
+     "count": 24
+    },
+    {
+     "label": "Rank 2",
+     "pct": 17.482517,
+     "count": 25
+    },
+    {
+     "label": "Rank 3",
+     "pct": 65.734266,
+     "count": 94
+    }
+   ],
+   "prefix": "q15",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Internal policies restricting external cloud connectivity",
+   "base": 132,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 20.454545,
+     "count": 27
+    },
+    {
+     "label": "Rank 2",
+     "pct": 40.151515,
+     "count": 53
+    },
+    {
+     "label": "Rank 3",
+     "pct": 39.393939,
+     "count": 52
+    }
+   ],
+   "prefix": "q15",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Integration with existing systems",
+   "base": 178,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 24.157303,
+     "count": 43
+    },
+    {
+     "label": "Rank 2",
+     "pct": 48.876404,
+     "count": 87
+    },
+    {
+     "label": "Rank 3",
+     "pct": 26.966292,
+     "count": 48
+    }
+   ],
+   "prefix": "q15",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Subscription, migration or operating costs",
+   "base": 94,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 29.787234,
+     "count": 28
+    },
+    {
+     "label": "Rank 2",
+     "pct": 50.0,
+     "count": 47
+    },
+    {
+     "label": "Rank 3",
+     "pct": 20.212766,
+     "count": 19
+    }
+   ],
+   "prefix": "q15",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Limited internal skills or resources",
+   "base": 181,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 38.121547,
+     "count": 69
+    },
+    {
+     "label": "Rank 2",
+     "pct": 39.779006,
+     "count": 72
+    },
+    {
+     "label": "Rank 3",
+     "pct": 22.099448,
+     "count": 40
+    }
+   ],
+   "prefix": "q15",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Limited partner implementation or support capability",
+   "base": 106,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 52.830189,
+     "count": 56
+    },
+    {
+     "label": "Rank 2",
+     "pct": 15.09434,
+     "count": 16
+    },
+    {
+     "label": "Rank 3",
+     "pct": 32.075472,
+     "count": 34
+    }
+   ],
+   "prefix": "q15",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security? - Cybersecurity or privacy concerns",
+   "base": 114,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 61.403509,
+     "count": 70
+    },
+    {
+     "label": "Rank 2",
+     "pct": 14.035088,
+     "count": 16
+    },
+    {
+     "label": "Rank 3",
+     "pct": 24.561404,
+     "count": 28
+    }
+   ],
+   "prefix": "q15",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q15_What barriers, if any, could slow or prevent your organization from expanding cloud or hybrid management capabilities of physical security?",
+   "base": 1,
+   "rows": [
+    {
+     "label": "No significant barriers",
+     "pct": 100.0,
+     "count": 1
+    },
+    {
+     "label": "Don’t know",
+     "pct": 0.0,
+     "count": 0
+    }
+   ],
+   "prefix": "q15",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Data residency or local-hosting requirements",
+   "base": 166,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 18.674699,
+     "count": 31
+    },
+    {
+     "label": "Rank 2",
+     "pct": 25.903614,
+     "count": 43
+    },
+    {
+     "label": "Rank 3",
+     "pct": 55.421687,
+     "count": 92
+    }
+   ],
+   "prefix": "q16",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Internal policies restricting external cloud connectivity",
+   "base": 125,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 24.8,
+     "count": 31
+    },
+    {
+     "label": "Rank 2",
+     "pct": 38.4,
+     "count": 48
+    },
+    {
+     "label": "Rank 3",
+     "pct": 36.8,
+     "count": 46
+    }
+   ],
+   "prefix": "q16",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Integration with existing systems",
+   "base": 152,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 29.605263,
+     "count": 45
+    },
+    {
+     "label": "Rank 2",
+     "pct": 51.973684,
+     "count": 79
+    },
+    {
+     "label": "Rank 3",
+     "pct": 18.421053,
+     "count": 28
+    }
+   ],
+   "prefix": "q16",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Subscription, migration or operating costs",
+   "base": 100,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 34.0,
+     "count": 34
+    },
+    {
+     "label": "Rank 2",
+     "pct": 44.0,
+     "count": 44
+    },
+    {
+     "label": "Rank 3",
+     "pct": 22.0,
+     "count": 22
+    }
+   ],
+   "prefix": "q16",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Limited internal skills or resources",
+   "base": 137,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 42.335766,
+     "count": 58
+    },
+    {
+     "label": "Rank 2",
+     "pct": 30.656934,
+     "count": 42
+    },
+    {
+     "label": "Rank 3",
+     "pct": 27.007299,
+     "count": 37
+    }
+   ],
+   "prefix": "q16",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Limited partner implementation or support capability",
+   "base": 129,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 47.286822,
+     "count": 61
+    },
+    {
+     "label": "Rank 2",
+     "pct": 14.728682,
+     "count": 19
+    },
+    {
+     "label": "Rank 3",
+     "pct": 37.984496,
+     "count": 49
+    }
+   ],
+   "prefix": "q16",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities? - Cybersecurity or privacy concerns",
+   "base": 64,
+   "rows": [
+    {
+     "label": "Rank 1",
+     "pct": 53.125,
+     "count": 34
+    },
+    {
+     "label": "Rank 2",
+     "pct": 23.4375,
+     "count": 15
+    },
+    {
+     "label": "Rank 3",
+     "pct": 23.4375,
+     "count": 15
+    }
+   ],
+   "prefix": "q16",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "Q16_What barriers prevent your organization from expanding cloud, edge or hybrid-management of physical security capabilities?",
+   "base": 3,
+   "rows": [
+    {
+     "label": "No significant barriers",
+     "pct": 100.0,
+     "count": 3
+    },
+    {
+     "label": "Don’t know",
+     "pct": 0.0,
+     "count": 0
+    }
+   ],
+   "prefix": "q16",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "S8_Using your best estimate, how many employees work for your organization worldwide?",
+   "base": 615,
+   "rows": [
+    {
+     "label": "1,000 to 4,999 employees",
+     "pct": 34.308943,
+     "count": 211
+    },
+    {
+     "label": "5,000 to 19,999 employees",
+     "pct": 31.382114,
+     "count": 193
+    },
+    {
+     "label": "20,000 to 49,999 employees",
+     "pct": 22.276423,
+     "count": 137
+    },
+    {
+     "label": "50,000 or more employees",
+     "pct": 12.03252,
+     "count": 74
+    }
+   ],
+   "prefix": "s8",
+   "baseLabel": "Base: All Respondents"
+  },
+  {
+   "title": "FlagS8_Flag question based on S2 and S8.",
+   "base": 615,
+   "rows": [
+    {
+     "label": "Do not flag",
+     "pct": 100.0,
+     "count": 615
+    }
+   ],
+   "prefix": "flags8",
+   "baseLabel": "Base: All Respondents"
+  }
+ ]
+}
